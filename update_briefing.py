@@ -1,0 +1,86 @@
+import os
+import json
+import datetime
+import feedparser
+from google import genai
+from google.genai import types
+
+client = genai.Client(api_key=os.environ["GEMINI_API_KEY"])
+
+PODCAST_FEEDS = [
+    {"name": "The MBW Podcast", "url": "https://media.rss.com/music-business-worldwide/feed.xml", "lang": "EN"},
+    {"name": "How Music Charts", "url": "https://feeds.transistor.fm/how-music-charts-from-chartmetric", "lang": "EN"},
+    {"name": "The New Music Business", "url": "https://feeds.acast.com/public/shows/6b22dabf-b9be-45c2-bddb-1483c14ab221", "lang": "EN"},
+    {"name": "And The Writer Is...", "url": "https://feeds.acast.com/public/shows/05db9598-9baf-443a-ab69-21a77284c034", "lang": "EN"},
+    {"name": "Trapital", "url": "https://feeds.megaphone.fm/ALIAL5947999035", "lang": "EN"},
+    {"name": "Monte le Son", "url": "https://dans-le-tempo.podigee.io/feed/mp3", "lang": "FR"},
+]
+
+
+def fetch_latest_podcasts():
+    episodes = []
+    for feed_info in PODCAST_FEEDS:
+        try:
+            feed = feedparser.parse(feed_info["url"])
+            if feed.entries:
+                latest = feed.entries[0]
+                episodes.append({
+                    "podcast": feed_info["name"],
+                    "lang": feed_info["lang"],
+                    "title": latest.get("title", "Sans titre"),
+                    "published": latest.get("published", ""),
+                    "summary_raw": latest.get("summary", "")[:2500],
+                    "link": latest.get("link", ""),
+                })
+        except Exception as e:
+            print(f"Erreur sur {feed_info['name']}: {e}")
+    return episodes
+
+
+def generate_daily_briefing():
+    raw_podcasts = fetch_latest_podcasts()
+    today_str = datetime.date.today().strftime("%Y-%m-%d")
+
+    prompt = f"""
+    Tu es un analyste A&R, Publishing et Music Business senior basé à Paris.
+    Nous sommes le {today_str}.
+    Voici les derniers épisodes des podcasts de l'industrie musicale :
+    {json.dumps(raw_podcasts, ensure_ascii=False)}
+
+    Génère un objet JSON valide contenant exactement cette structure :
+    {{
+      "updated_at": "{today_str} 06:00",
+      "podcasts": [
+        {{
+          "podcast": "Nom du podcast",
+          "episode": "Titre traduit ou original",
+          "lang": "FR ou EN",
+          "link": "URL",
+          "key_takeaways": [
+            "Point actionnable 1 orienté business/édition/streaming",
+            "Point actionnable 2"
+          ]
+        }}
+      ],
+      "radar_notes": "Une synthèse stratégique en 2 phrases des signaux faibles du jour pour un éditeur/manager indépendant en France et en Europe."
+    }}
+    """
+
+    response = client.models.generate_content(
+        model="gemini-2.5-flash",
+        contents=prompt,
+        config=types.GenerateContentConfig(
+            response_mime_type="application/json",
+            temperature=0.3,
+        ),
+    )
+
+    briefing_data = json.loads(response.text)
+    with open("data.json", "w", encoding="utf-8") as f:
+        json.dump(briefing_data, f, ensure_ascii=False, indent=2)
+
+    print("Briefing généré avec succès dans data.json")
+
+
+if __name__ == "__main__":
+    generate_daily_briefing()
