@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>SonicRadar — Briefing Musical Quotidien</title>
+  <title>SonicRadar — Briefing & Veille Équipe</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
   <script>
@@ -27,37 +27,78 @@
   </script>
   <style>
     body { background-color: #09090b; color: #f4f4f5; }
+    ::-webkit-scrollbar { width: 6px; height: 6px; }
+    ::-webkit-scrollbar-track { background: #09090b; }
+    ::-webkit-scrollbar-thumb { background: #27272a; border-radius: 3px; }
   </style>
 </head>
 <body class="min-h-screen flex flex-col antialiased selection:bg-emerald-500/30">
 
+  <!-- TOP BAR & SÉLECTEUR DE PROFIL ÉQUIPE -->
   <header class="sticky top-0 z-30 border-b border-border bg-bg/90 backdrop-blur-md">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-4">
       <div class="flex items-center gap-3">
         <div class="w-2.5 h-2.5 rounded-full bg-emerald-500 animate-pulse"></div>
         <h1 class="font-semibold tracking-tight text-base sm:text-lg">
           SONIC<span class="text-emerald-400">RADAR</span>
+          <span class="hidden md:inline text-xs font-mono text-zinc-500 ml-2 border border-border px-2 py-0.5 rounded">ÉQUIPE</span>
         </h1>
       </div>
-      <span id="lastUpdateText" class="text-xs font-mono text-zinc-400">Briefing quotidien</span>
+
+      <div class="flex items-center gap-2 sm:gap-3">
+        <span id="syncBadge" class="hidden sm:inline-flex items-center gap-1.5 text-[11px] font-mono px-2.5 py-1 rounded-full bg-emerald-950/60 border border-emerald-700/50 text-emerald-400">
+          ● Connexion Firebase...
+        </span>
+
+        <div class="relative flex items-center gap-2 bg-surface border border-border rounded-lg px-2.5 py-1.5">
+          <div id="activeAvatar" class="w-6 h-6 rounded-full bg-emerald-600 text-white text-xs font-bold flex items-center justify-center">S</div>
+          <select id="profileSelect" onchange="switchProfile(this.value)" class="bg-transparent text-sm font-medium text-zinc-100 focus:outline-none cursor-pointer pr-2"></select>
+        </div>
+
+        <button onclick="openNewProfileModal()" title="Créer un profil membre" class="px-3 py-1.5 text-xs font-medium bg-zinc-800 hover:bg-zinc-700 text-zinc-200 border border-border rounded-lg transition">
+          + Membre
+        </button>
+      </div>
     </div>
   </header>
 
   <main class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 py-6 space-y-6">
 
-    <!-- SYNTHÈSE STRATÉGIQUE -->
+    <!-- SYNTHÈSE STRATÉGIQUE DU JOUR -->
     <section class="bg-surface border border-border rounded-xl p-4 text-sm text-zinc-300">
-      <span class="font-mono text-xs text-emerald-400 uppercase block mb-1">Signal stratégique du jour</span>
-      <p id="radarNotes">Chargement du briefing...</p>
+      <div class="flex items-center justify-between mb-1">
+        <span class="font-mono text-xs text-emerald-400 uppercase">Signal stratégique du jour</span>
+        <span id="lastUpdateText" class="text-xs font-mono text-zinc-500">Briefing quotidien</span>
+      </div>
+      <p id="radarNotes">Chargement de la synthèse quotidienne...</p>
     </section>
 
-    <!-- FILTRES -->
+    <!-- VEILLE PERSONNALISÉE DU MEMBRE -->
+    <section class="bg-surface border border-border rounded-xl p-4 sm:p-5">
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-3">
+        <div>
+          <h2 class="text-sm font-semibold text-zinc-100 flex items-center gap-2">
+            <span>Veille personnalisée de <span id="memberNameTitle" class="text-emerald-400">Sébastien</span></span>
+          </h2>
+          <p class="text-xs text-zinc-400 mt-0.5">Tes mots-clés, hashtags et artistes surlignent automatiquement les détections et résumés.</p>
+        </div>
+        <form onsubmit="addCustomSearch(event)" class="flex gap-2">
+          <input id="customSearchInput" type="text" placeholder="Ex: #afrohouse, SACEM, pop fr..." class="bg-bg border border-border rounded-lg px-3 py-1.5 text-xs text-zinc-100 placeholder-zinc-500 focus:outline-none focus:border-emerald-500 w-56 sm:w-64" required />
+          <button type="submit" class="px-3 py-1.5 bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-medium rounded-lg transition">
+            Ajouter
+          </button>
+        </form>
+      </div>
+      <div id="savedSearchesList" class="flex flex-wrap gap-2 items-center min-h-[28px]"></div>
+    </section>
+
+    <!-- BARRE DE FILTRES -->
     <section class="flex flex-wrap items-center justify-between gap-3 bg-surface/60 border border-border rounded-xl p-3">
       <div class="flex flex-wrap items-center gap-2">
         <div class="flex bg-bg p-1 rounded-lg border border-border text-xs">
           <button onclick="setFilter('region', 'ALL')" data-region="ALL" class="region-btn px-2.5 py-1 rounded-md bg-zinc-800 text-white font-medium">Tous</button>
-          <button onclick="setFilter('region', 'FR')" data-region="FR" class="region-btn px-2.5 py-1 rounded-md text-zinc-400 hover:text-white">🇫🇷 France</button>
-          <button onclick="setFilter('region', 'EU')" data-region="EU" class="region-btn px-2.5 py-1 rounded-md text-zinc-400 hover:text-white">🇪🇺 Europe</button>
+          <button onclick="setFilter('region', 'FR')" data-region="FR" class="region-btn px-2.5 py-1 rounded-md text-zinc-400 hover:text-white">France</button>
+          <button onclick="setFilter('region', 'EU')" data-region="EU" class="region-btn px-2.5 py-1 rounded-md text-zinc-400 hover:text-white">Europe</button>
         </div>
 
         <select id="platformFilter" onchange="setFilter('platform', this.value)" class="bg-bg border border-border rounded-lg px-3 py-1.5 text-xs text-zinc-200 focus:outline-none">
@@ -72,15 +113,20 @@
           <input type="checkbox" id="indieOnly" onchange="setFilter('indieOnly', this.checked)" class="accent-emerald-500 rounded">
           <span class="text-zinc-300">Indé / Non-signé uniquement</span>
         </label>
+
+        <label class="inline-flex items-center gap-2 px-3 py-1.5 bg-bg border border-border rounded-lg text-xs cursor-pointer select-none">
+          <input type="checkbox" id="myMatchesOnly" onchange="setFilter('myMatchesOnly', this.checked)" class="accent-purple-500 rounded">
+          <span class="text-zinc-300">Mes alertes uniquement</span>
+        </label>
       </div>
 
-      <input type="text" id="liveSearch" oninput="setFilter('query', this.value)" placeholder="Filtrer artiste, son, #hashtag..." class="bg-bg border border-border rounded-lg px-3 py-1.5 text-xs text-zinc-100 placeholder-zinc-500 focus:outline-none focus:border-emerald-500 w-full sm:w-64">
+      <input type="text" id="liveSearch" oninput="setFilter('query', this.value)" placeholder="Filtrer artiste, son, #hashtag..." class="bg-bg border border-border rounded-lg px-3 py-1.5 text-xs text-zinc-100 placeholder-zinc-500 focus:outline-none focus:border-emerald-500 w-full sm:w-60">
     </section>
 
-    <!-- CONTENU PRINCIPAL -->
+    <!-- GRILLE PRINCIPALE -->
     <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
 
-      <!-- TENDANCES & BREAKOUTS -->
+      <!-- COLONNE GAUCHE (2/3) : SIGNAUX & BREAKOUTS -->
       <div class="lg:col-span-2 space-y-4">
         <div class="flex items-center justify-between">
           <h2 class="text-sm font-semibold uppercase tracking-wider text-zinc-400 font-mono">
@@ -90,47 +136,208 @@
         <div id="trendsContainer" class="space-y-3"></div>
       </div>
 
-      <!-- WATCHLIST PERSO & PODCASTS -->
+      <!-- COLONNE DROITE (1/3) : WATCHLIST & PODCASTS -->
       <div class="space-y-6">
+
+        <!-- WATCHLIST -->
         <div class="bg-surface border border-border rounded-xl p-4">
-          <h3 class="text-sm font-semibold text-zinc-100 mb-3">⭐ Ma Watchlist</h3>
+          <div class="flex items-center justify-between mb-3">
+            <h3 class="text-sm font-semibold text-zinc-100">Watchlist</h3>
+            <div class="flex bg-bg p-0.5 rounded-lg border border-border text-[11px]">
+              <button onclick="setWatchlistScope('MINE')" id="wlMineBtn" class="px-2 py-1 rounded bg-zinc-800 text-white font-medium">La mienne</button>
+              <button onclick="setWatchlistScope('TEAM')" id="wlTeamBtn" class="px-2 py-1 rounded text-zinc-400 hover:text-white">Équipe</button>
+            </div>
+          </div>
           <div id="watchlistContainer" class="space-y-2.5 max-h-80 overflow-y-auto pr-1"></div>
         </div>
 
+        <!-- RÉSUMÉS PODCASTS DU MATIN -->
         <div class="bg-surface border border-border rounded-xl p-4">
           <div class="flex items-center justify-between mb-3">
-            <h3 class="text-sm font-semibold text-zinc-100">🎧 Podcasts Industrie</h3>
+            <h3 class="text-sm font-semibold text-zinc-100">Briefing Podcasts IA</h3>
             <span class="text-[11px] font-mono text-emerald-400">Auto 06h00</span>
           </div>
           <div id="podcastsContainer" class="space-y-3"></div>
         </div>
-      </div>
 
+      </div>
     </div>
   </main>
 
-  <script>
+  <!-- MODALE CRÉATION PROFIL MEMBRE -->
+  <div id="profileModal" class="hidden fixed inset-0 z-50 bg-black/75 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-surface border border-border rounded-xl max-w-sm w-full p-5 space-y-4">
+      <div class="flex items-center justify-between">
+        <h3 class="text-base font-semibold">Nouveau profil équipe</h3>
+        <button onclick="closeNewProfileModal()" class="text-zinc-400 hover:text-white text-sm">✕</button>
+      </div>
+      <form onsubmit="createProfile(event)" class="space-y-3">
+        <div>
+          <label class="block text-xs text-zinc-400 mb-1">Prénom / Pseudo</label>
+          <input id="newMemberName" type="text" placeholder="Ex: Julie, Tom, Justine..." required class="w-full bg-bg border border-border rounded-lg px-3 py-2 text-sm text-white focus:outline-none focus:border-emerald-500">
+        </div>
+        <div>
+          <label class="block text-xs text-zinc-400 mb-1">Rôle</label>
+          <input id="newMemberRole" type="text" placeholder="Ex: Management, Publishing, A&R..." class="w-full bg-bg border border-border rounded-lg px-3 py-2 text-sm text-white focus:outline-none focus:border-emerald-500">
+        </div>
+        <div>
+          <label class="block text-xs text-zinc-400 mb-1">Couleur d'avatar</label>
+          <select id="newMemberColor" class="w-full bg-bg border border-border rounded-lg px-3 py-2 text-sm text-white">
+            <option value="bg-emerald-600">Émeraude</option>
+            <option value="bg-purple-600">Violet</option>
+            <option value="bg-sky-600">Bleu</option>
+            <option value="bg-amber-600">Ambre</option>
+            <option value="bg-rose-600">Rose</option>
+          </select>
+        </div>
+        <div class="pt-2 flex justify-end gap-2">
+          <button type="button" onclick="closeNewProfileModal()" class="px-3 py-1.5 text-xs text-zinc-400 hover:text-white">Annuler</button>
+          <button type="submit" class="px-4 py-1.5 bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-medium rounded-lg">Créer le profil</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script type="module">
+    import { initializeApp } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js";
+    import { getFirestore, doc, setDoc, onSnapshot, collection } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js";
+
+    const firebaseConfig = {
+      apiKey: "AIzaSyBGHXel5A3d6w0sy3FDY4CPOhAp6euco9s",
+      authDomain: "sonic-radar-team.firebaseapp.com",
+      projectId: "sonic-radar-team",
+      storageBucket: "sonic-radar-team.firebasestorage.app",
+      messagingSenderId: "757029948254",
+      appId: "1:757029948254:web:aaa64247ab1b75019d9dcf"
+    };
+
+    const app = initializeApp(firebaseConfig);
+    const db = getFirestore(app);
+
+    const defaultProfiles = {
+      seb: { id: "seb", name: "Sébastien", role: "Publishing & Management", color: "bg-emerald-600", searches: ["#afrohouse", "shatta", "indé", "SACEM"], watchlist: {} },
+      julie: { id: "julie", name: "Julie", role: "Artist Management", color: "bg-purple-600", searches: ["pop fr", "olympia", "live"], watchlist: {} },
+      tom: { id: "tom", name: "Tom", role: "Day-to-Day / Scouting", color: "bg-sky-600", searches: ["rap fr", "jersey", "tiktok"], watchlist: {} },
+      justine: { id: "justine", name: "Justine", role: "Studio & Production", color: "bg-amber-600", searches: ["session", "prod", "r&b"], watchlist: {} }
+    };
+
     let state = {
-      watchlist: JSON.parse(localStorage.getItem("sr_solo_watchlist")) || {},
-      filters: { region: "ALL", platform: "ALL", indieOnly: false, query: "" },
+      profiles: JSON.parse(localStorage.getItem("sr_profiles")) || defaultProfiles,
+      activeProfileId: localStorage.getItem("sr_active_profile") || "seb",
+      watchlistScope: "MINE",
+      filters: { region: "ALL", platform: "ALL", indieOnly: false, myMatchesOnly: false, query: "" },
       trends: [],
       podcasts: []
     };
 
-    function saveWatchlist() {
-      localStorage.setItem("sr_solo_watchlist", JSON.stringify(state.watchlist));
+    async function loadDailyJson() {
+      try {
+        const res = await fetch("./data.json?t=" + Date.now());
+        if (res.ok) {
+          const daily = await res.json();
+          if (daily.podcasts && daily.podcasts.length) state.podcasts = daily.podcasts;
+          if (daily.trends && daily.trends.length) state.trends = daily.trends;
+          if (daily.updated_at) document.getElementById("lastUpdateText").textContent = "Mis à jour • " + daily.updated_at;
+          if (daily.radar_notes) document.getElementById("radarNotes").textContent = daily.radar_notes;
+          renderAll();
+        }
+      } catch (e) {}
     }
 
-    window.toggleWatchlist = (id) => {
-      if (state.watchlist[id]) {
-        delete state.watchlist[id];
+    onSnapshot(collection(db, "team_profiles"), (snapshot) => {
+      const badge = document.getElementById("syncBadge");
+      badge.textContent = "● Sync Équipe Temps Réel";
+      if (!snapshot.empty) {
+        const remoteProfiles = {};
+        snapshot.forEach(docSnap => { remoteProfiles[docSnap.id] = docSnap.data(); });
+        state.profiles = remoteProfiles;
+        if (!state.profiles[state.activeProfileId]) {
+          state.activeProfileId = Object.keys(state.profiles)[0];
+        }
+        localStorage.setItem("sr_profiles", JSON.stringify(state.profiles));
+        renderAll();
       } else {
-        const note = prompt("Note rapide (optionnel) :", "") || "";
-        state.watchlist[id] = { note };
+        Object.values(state.profiles).forEach(p => setDoc(doc(db, "team_profiles", p.id), p));
       }
-      saveWatchlist();
-      renderTrends();
-      renderWatchlist();
+    }, (error) => {
+      const badge = document.getElementById("syncBadge");
+      badge.textContent = "● Mode Local";
+      badge.className = "hidden sm:inline-flex items-center gap-1.5 text-[11px] font-mono px-2.5 py-1 rounded-full bg-amber-950/60 border border-amber-700/50 text-amber-400";
+    });
+
+    async function persistProfiles() {
+      localStorage.setItem("sr_profiles", JSON.stringify(state.profiles));
+      localStorage.setItem("sr_active_profile", state.activeProfileId);
+      const active = state.profiles[state.activeProfileId];
+      await setDoc(doc(db, "team_profiles", active.id), active);
+    }
+
+    window.switchProfile = (id) => {
+      state.activeProfileId = id;
+      localStorage.setItem("sr_active_profile", id);
+      renderAll();
+    };
+
+    window.openNewProfileModal = () => document.getElementById("profileModal").classList.remove("hidden");
+    window.closeNewProfileModal = () => document.getElementById("profileModal").classList.add("hidden");
+
+    window.createProfile = async (e) => {
+      e.preventDefault();
+      const name = document.getElementById("newMemberName").value.trim();
+      const role = document.getElementById("newMemberRole").value.trim() || "Équipe";
+      const color = document.getElementById("newMemberColor").value;
+      if (!name) return;
+      const id = name.toLowerCase().replace(/[^a-z0-9]/g, "") + "_" + Date.now().toString().slice(-3);
+      state.profiles[id] = { id, name, role, color, searches: [], watchlist: {} };
+      state.activeProfileId = id;
+      await persistProfiles();
+      document.getElementById("newMemberName").value = "";
+      document.getElementById("newMemberRole").value = "";
+      closeNewProfileModal();
+      renderAll();
+    };
+
+    window.addCustomSearch = async (e) => {
+      e.preventDefault();
+      const input = document.getElementById("customSearchInput");
+      const term = input.value.trim();
+      if (!term) return;
+      const profile = state.profiles[state.activeProfileId];
+      if (!profile.searches) profile.searches = [];
+      if (!profile.searches.includes(term)) {
+        profile.searches.push(term);
+        await persistProfiles();
+        renderAll();
+      }
+      input.value = "";
+    };
+
+    window.removeCustomSearch = async (term) => {
+      const profile = state.profiles[state.activeProfileId];
+      profile.searches = (profile.searches || []).filter(s => s !== term);
+      await persistProfiles();
+      renderAll();
+    };
+
+    window.toggleWatchlist = async (trendId) => {
+      const profile = state.profiles[state.activeProfileId];
+      if (!profile.watchlist) profile.watchlist = {};
+      if (profile.watchlist[trendId]) {
+        delete profile.watchlist[trendId];
+      } else {
+        const trendObj = state.trends.find(t => t.id === trendId) || {};
+        const note = prompt("Ajouter une note rapide A&R / Édition (optionnel) :", "") || "";
+        profile.watchlist[trendId] = {
+          savedAt: new Date().toLocaleDateString("fr-FR"),
+          note,
+          title: trendObj.title || trendId,
+          artist: trendObj.artist || "",
+          platform: trendObj.platform || "",
+          growth: trendObj.growth || ""
+        };
+      }
+      await persistProfiles();
+      renderAll();
     };
 
     window.setFilter = (key, val) => {
@@ -145,12 +352,54 @@
       renderTrends();
     };
 
+    window.setWatchlistScope = (scope) => {
+      state.watchlistScope = scope;
+      document.getElementById("wlMineBtn").className = scope === "MINE" ? "px-2 py-1 rounded bg-zinc-800 text-white font-medium" : "px-2 py-1 rounded text-zinc-400 hover:text-white";
+      document.getElementById("wlTeamBtn").className = scope === "TEAM" ? "px-2 py-1 rounded bg-zinc-800 text-white font-medium" : "px-2 py-1 rounded text-zinc-400 hover:text-white";
+      renderWatchlist();
+    };
+
+    function getMatchedTerms(trend, searches) {
+      const haystack = `${trend.title || ""} ${trend.artist || ""} ${trend.hashtag || ""} ${trend.genre || ""} ${trend.insight || ""}`.toLowerCase();
+      return (searches || []).filter(term => haystack.includes(term.toLowerCase()));
+    }
+
+    function renderProfileHeader() {
+      const select = document.getElementById("profileSelect");
+      select.innerHTML = Object.values(state.profiles).map(p =>
+        `<option value="${p.id}" ${p.id === state.activeProfileId ? "selected" : ""}>${p.name} (${p.role})</option>`
+      ).join("");
+
+      const active = state.profiles[state.activeProfileId];
+      const avatar = document.getElementById("activeAvatar");
+      avatar.textContent = active.name.charAt(0).toUpperCase();
+      avatar.className = `w-6 h-6 rounded-full ${active.color} text-white text-xs font-bold flex items-center justify-center`;
+      document.getElementById("memberNameTitle").textContent = active.name;
+
+      const list = document.getElementById("savedSearchesList");
+      const searches = active.searches || [];
+      if (!searches.length) {
+        list.innerHTML = `<span class="text-xs text-zinc-500 italic">Aucune alerte enregistrée pour ${active.name}. Ajoute un mot-clé ci-dessus.</span>`;
+      } else {
+        list.innerHTML = searches.map(term => `
+          <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-xs font-mono bg-purple-950/50 border border-purple-700/50 text-purple-300">
+            ${term}
+            <button onclick="removeCustomSearch('${term.replace(/'/g, "\\'")}')" class="hover:text-white ml-0.5">×</button>
+          </span>
+        `).join("");
+      }
+    }
+
     function renderTrends() {
-      const { region, platform, indieOnly, query } = state.filters;
+      const active = state.profiles[state.activeProfileId];
+      const { region, platform, indieOnly, myMatchesOnly, query } = state.filters;
+
       const filtered = state.trends.filter(t => {
         if (region !== "ALL" && t.region !== region) return false;
         if (platform !== "ALL" && t.platform !== platform) return false;
         if (indieOnly && !t.indie) return false;
+        const matches = getMatchedTerms(t, active.searches);
+        if (myMatchesOnly && matches.length === 0) return false;
         if (query) {
           const q = query.toLowerCase();
           const text = `${t.title || ""} ${t.artist || ""} ${t.hashtag || ""} ${t.genre || ""} ${t.insight || ""}`.toLowerCase();
@@ -163,20 +412,24 @@
       const container = document.getElementById("trendsContainer");
 
       if (!filtered.length) {
-        container.innerHTML = `<div class="bg-surface border border-border rounded-xl p-8 text-center text-sm text-zinc-500">Aucun signal trouvé pour ces critères.</div>`;
+        container.innerHTML = `<div class="bg-surface border border-border rounded-xl p-8 text-center text-sm text-zinc-500">Aucun signal ne correspond à ces filtres.</div>`;
         return;
       }
 
       container.innerHTML = filtered.map(t => {
-        const isSaved = Boolean(state.watchlist[t.id]);
+        const isSaved = Boolean((active.watchlist || {})[t.id]);
+        const matched = getMatchedTerms(t, active.searches);
+        const highlightClass = matched.length ? "border-purple-500/60 bg-purple-950/10" : "border-border bg-surface";
+
         return `
-          <article class="bg-surface border border-border rounded-xl p-4 hover:bg-surfaceHover transition">
+          <article class="${highlightClass} border rounded-xl p-4 hover:bg-surfaceHover transition">
             <div class="flex items-start justify-between gap-3">
               <div class="space-y-1">
                 <div class="flex flex-wrap items-center gap-2">
-                  <span class="text-xs font-mono px-2 py-0.5 rounded bg-zinc-800 text-zinc-300">${t.region === "FR" ? "🇫🇷 FR" : "🇪🇺 EU"}</span>
+                  <span class="text-xs font-mono px-2 py-0.5 rounded bg-zinc-800 text-zinc-300">${t.region === "FR" ? "FR" : "EU"}</span>
                   <span class="text-xs font-mono px-2 py-0.5 rounded bg-zinc-800 text-emerald-400">${t.platform}</span>
                   ${t.indie ? `<span class="text-[11px] font-mono px-2 py-0.5 rounded bg-emerald-950/80 border border-emerald-700/50 text-emerald-300">INDÉ / NON-SIGNÉ</span>` : ""}
+                  ${matched.map(m => `<span class="text-[11px] font-mono px-2 py-0.5 rounded bg-purple-900/60 text-purple-200">${m}</span>`).join("")}
                 </div>
                 <h3 class="text-base font-semibold text-white pt-1">${t.title} <span class="text-zinc-400 font-normal">— ${t.artist}</span></h3>
                 <p class="text-xs text-zinc-400">${t.genre || ""} ${t.hashtag ? `• <span class="font-mono text-zinc-300">${t.hashtag}</span>` : ""}</p>
@@ -192,7 +445,7 @@
                 </button>
               </div>
             </div>
-            ${t.insight ? `<p class="mt-3 pt-2.5 border-t border-border/60 text-xs text-zinc-300 leading-relaxed">${t.insight}</p>` : ""}
+            ${t.insight ? `<p class="mt-3 pt-2.5 border-t border-border/60 text-xs text-zinc-300 leading-relaxed"><span class="text-zinc-500 font-mono">NOTE A&R :</span> ${t.insight}</p>` : ""}
           </article>
         `;
       }).join("");
@@ -200,68 +453,76 @@
 
     function renderWatchlist() {
       const container = document.getElementById("watchlistContainer");
-      const entries = Object.entries(state.watchlist)
-        .map(([id, meta]) => ({ trend: state.trends.find(t => t.id === id), meta }))
-        .filter(item => item.trend);
+      const active = state.profiles[state.activeProfileId];
+      let items = [];
 
-      if (!entries.length) {
-        container.innerHTML = `<p class="text-xs text-zinc-500 italic py-2">Aucun titre sauvegardé.</p>`;
+      if (state.watchlistScope === "MINE") {
+        Object.entries(active.watchlist || {}).forEach(([trendId, meta]) => {
+          const liveTrend = state.trends.find(t => t.id === trendId);
+          items.push({ trendId, trend: liveTrend || meta, meta, owner: active });
+        });
+      } else {
+        Object.values(state.profiles).forEach(member => {
+          Object.entries(member.watchlist || {}).forEach(([trendId, meta]) => {
+            const liveTrend = state.trends.find(t => t.id === trendId);
+            items.push({ trendId, trend: liveTrend || meta, meta, owner: member });
+          });
+        });
+      }
+
+      if (!items.length) {
+        container.innerHTML = `<p class="text-xs text-zinc-500 italic py-3">Aucun titre épinglé pour le moment.</p>`;
         return;
       }
 
-      container.innerHTML = entries.map(({ trend, meta }) => `
+      container.innerHTML = items.map(({ trendId, trend, meta, owner }) => `
         <div class="p-2.5 rounded-lg bg-bg border border-border text-xs space-y-1">
           <div class="flex items-center justify-between gap-2">
-            <span class="font-semibold text-zinc-100 truncate">${trend.title} — ${trend.artist}</span>
-            <button onclick="toggleWatchlist('${trend.id}')" class="text-zinc-500 hover:text-rose-400">✕</button>
+            <span class="font-semibold text-zinc-100 truncate">${trend.title || trendId}${trend.artist ? ` — ${trend.artist}` : ""}</span>
+            ${state.watchlistScope === "TEAM"
+              ? `<span class="text-[10px] px-1.5 py-0.5 rounded ${owner.color} text-white shrink-0">${owner.name}</span>`
+              : `<button onclick="toggleWatchlist('${trendId}')" class="text-zinc-500 hover:text-rose-400">✕</button>`}
           </div>
-          <div class="text-[11px] font-mono text-emerald-400">${trend.platform} • ${trend.region}</div>
-          ${meta.note ? `<p class="text-[11px] text-zinc-400 bg-surface p-1.5 rounded border border-border/50">“${meta.note}”</p>` : ""}
+          <div class="text-[11px] font-mono text-emerald-400">${trend.platform || ""}${trend.growth ? ` • ${trend.growth}` : ""}</div>
+          ${meta.note ? `<p class="text-[11px] text-zinc-400 bg-surface p-1.5 rounded border border-border/50">« ${meta.note} »</p>` : ""}
         </div>
       `).join("");
     }
 
     function renderPodcasts() {
       const container = document.getElementById("podcastsContainer");
+      const active = state.profiles[state.activeProfileId];
       if (!state.podcasts.length) {
-        container.innerHTML = `<p class="text-xs text-zinc-500">Aucun épisode chargé.</p>`;
+        container.innerHTML = `<p class="text-xs text-zinc-500">En attente du fichier data.json...</p>`;
         return;
       }
-      container.innerHTML = state.podcasts.map(p => `
-        <div class="p-3 rounded-lg bg-bg border border-border space-y-2">
-          <div class="flex items-center justify-between gap-2">
-            <span class="text-xs font-semibold text-emerald-400">${p.podcast}</span>
-            <span class="text-[10px] font-mono px-1.5 py-0.5 rounded bg-zinc-800 text-zinc-400">${p.lang || "INFO"}</span>
+      container.innerHTML = state.podcasts.map(p => {
+        const text = `${p.podcast} ${p.episode} ${(p.key_takeaways || []).join(" ")}`.toLowerCase();
+        const matched = (active.searches || []).filter(term => text.includes(term.toLowerCase()));
+        return `
+          <div class="p-3 rounded-lg bg-bg border ${matched.length ? "border-purple-500/60" : "border-border"} space-y-2">
+            <div class="flex items-center justify-between gap-2">
+              <span class="text-xs font-semibold text-emerald-400">${p.podcast}</span>
+              <span class="text-[10px] font-mono px-1.5 py-0.5 rounded bg-zinc-800 text-zinc-400">${p.lang || "INFO"}</span>
+            </div>
+            <p class="text-xs font-medium text-zinc-200 leading-snug">${p.episode}</p>
+            <ul class="space-y-1 text-[11px] text-zinc-400 list-disc pl-4">
+              ${(p.key_takeaways || []).map(pt => `<li>${pt}</li>`).join("")}
+            </ul>
           </div>
-          <p class="text-xs font-medium text-zinc-200 leading-snug">${p.episode}</p>
-          <ul class="space-y-1 text-[11px] text-zinc-400 list-disc pl-4">
-            ${(p.key_takeaways || []).map(pt => `<li>${pt}</li>`).join("")}
-          </ul>
-        </div>
-      `).join("");
+        `;
+      }).join("");
     }
 
-    async function init() {
-      try {
-        const res = await fetch("./data.json?t=" + Date.now());
-        if (res.ok) {
-          const data = await res.json();
-          state.podcasts = data.podcasts || [];
-          state.trends = data.trends || [];
-          if (data.updated_at) {
-            document.getElementById("lastUpdateText").textContent = "Mis à jour • " + data.updated_at;
-          }
-          if (data.radar_notes) {
-            document.getElementById("radarNotes").textContent = data.radar_notes;
-          }
-        }
-      } catch (_) {}
+    function renderAll() {
+      renderProfileHeader();
       renderTrends();
       renderWatchlist();
       renderPodcasts();
     }
 
-    init();
+    renderAll();
+    loadDailyJson();
   </script>
 </body>
 </html>
