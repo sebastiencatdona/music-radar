@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="fr" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SonicRadar — Briefing Quotidien</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            mono: ['JetBrains Mono', 'monospace'],
+          },
+          colors: {
+            bg: '#09090b',
+            surface: '#121215',
+            surfaceHover: '#1a1a1f',
+            border: '#27272a',
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    body { background-color: #09090b; color: #f4f4f5; }
+  </style>
+</head>
+<body class="min-h-screen antialiased">
+  <header class="border-b border-border bg-bg/90 sticky top-0 z-20">
+    <div class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
+      <div class="flex items-center gap-2.5">
+        <span class="w-2.5 h-2.5 rounded-full bg-emerald-500"></span>
+        <h1 class="font-semibold tracking-tight text-base sm:text-lg">
+          SONIC<span class="text-emerald-400">RADAR</span>
+        </h1>
+      </div>
+      <span id="updatedBadge" class="text-xs font-mono text-zinc-400">En attente du premier briefing</span>
+    </div>
+  </header>
+
+  <main class="max-w-6xl mx-auto px-4 py-6 space-y-6">
+    <section id="radarBanner" class="bg-surface border border-border rounded-xl p-4 text-sm text-zinc-300">
+      <span class="font-mono text-xs text-emerald-400 uppercase block mb-1">Signal du jour</span>
+      <p id="radarNotes">Le tableau de bord est en ligne. Une fois le script quotidien exécuté, les résumés de podcasts et tendances apparaîtront ici automatiquement.</p>
+    </section>
+
+    <section class="space-y-3">
+      <h2 class="text-xs font-mono uppercase tracking-wider text-zinc-400">Briefing Podcasts IA</h2>
+      <div id="podcastsGrid" class="grid grid-cols-1 md:grid-cols-2 gap-4"></div>
+    </section>
+  </main>
+
+  <script>
+    const fallbackPodcasts = [
+      {
+        podcast: "Exemple — The MBW Podcast",
+        episode: "Aperçu de mise en page avant le premier run automatique",
+        lang: "EN",
+        key_takeaways: [
+          "Cette carte d'exemple sera remplacée par les vrais épisodes dès que le robot aura tourné.",
+          "Vérifie que l'URL GitHub Pages s'affiche bien dans ton navigateur."
+        ]
+      }
+    ];
+
+    function renderPodcasts(list) {
+      const grid = document.getElementById("podcastsGrid");
+      grid.innerHTML = list.map(p => `
+        <article class="bg-surface border border-border rounded-xl p-4 space-y-2.5">
+          <div class="flex items-center justify-between gap-2">
+            <span class="text-xs font-semibold text-emerald-400">${p.podcast}</span>
+            <span class="text-[10px] font-mono px-2 py-0.5 rounded bg-zinc-800 text-zinc-300">${p.lang || "INFO"}</span>
+          </div>
+          <h3 class="text-sm font-medium text-white">${p.episode}</h3>
+          <ul class="space-y-1.5 text-xs text-zinc-400 list-disc pl-4">
+            ${(p.key_takeaways || []).map(item => `<li>${item}</li>`).join("")}
+          </ul>
+        </article>
+      `).join("");
+    }
+
+    async function init() {
+      renderPodcasts(fallbackPodcasts);
+      try {
+        const res = await fetch("./data.json?t=" + Date.now());
+        if (!res.ok) return;
+        const data = await res.json();
+        if (data.updated_at) {
+          document.getElementById("updatedBadge").textContent = "Mis à jour • " + data.updated_at;
+        }
+        if (data.radar_notes) {
+          document.getElementById("radarNotes").textContent = data.radar_notes;
+        }
+        if (Array.isArray(data.podcasts) && data.podcasts.length) {
+          renderPodcasts(data.podcasts);
+        }
+      } catch (_) {}
+    }
+
+    init();
+  </script>
+</body>
+</html>
