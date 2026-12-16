@@ -52,7 +52,7 @@
           <button id="langEnBtn" onclick="setLanguage('en')" class="px-2.5 py-1 rounded-md text-zinc-400 hover:text-white transition">EN</button>
         </div>
 
-        <span id="syncBadge" class="hidden lg:inline-flex items-center gap-1.5 text-[11px] font-mono px-2.5 py-1 rounded-full bg-emerald-950/60 border border-emerald-700/50 text-emerald-400">
+        <span id="syncBadge" class="hidden xl:inline-flex items-center gap-1.5 text-[11px] font-mono px-2.5 py-1 rounded-full bg-emerald-950/60 border border-emerald-700/50 text-emerald-400">
           ● Sync...
         </span>
 
@@ -60,6 +60,10 @@
           <div id="activeAvatar" class="w-6 h-6 rounded-full bg-emerald-600 text-white text-xs font-bold flex items-center justify-center">S</div>
           <select id="profileSelect" onchange="switchProfile(this.value)" class="bg-transparent text-sm font-medium text-zinc-100 focus:outline-none cursor-pointer pr-1"></select>
         </div>
+
+        <button id="editMemberBtn" onclick="openEditProfileModal()" class="px-2.5 py-1.5 text-xs font-medium bg-surface hover:bg-surfaceHover text-zinc-300 border border-border rounded-lg transition">
+          ✎ Éditer
+        </button>
 
         <button id="addMemberBtn" onclick="openNewProfileModal()" class="px-3 py-1.5 text-xs font-medium bg-zinc-800 hover:bg-zinc-700 text-zinc-200 border border-border rounded-lg transition">
           + Membre
@@ -202,9 +206,48 @@
     </div>
   </div>
 
+  <!-- MODALE MODIFICATION / SUPPRESSION PROFIL -->
+  <div id="editProfileModal" class="hidden fixed inset-0 z-50 bg-black/75 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-surface border border-border rounded-xl max-w-sm w-full p-5 space-y-4">
+      <div class="flex items-center justify-between">
+        <h3 id="editModalTitle" class="text-base font-semibold">Modifier le profil</h3>
+        <button onclick="closeEditProfileModal()" class="text-zinc-400 hover:text-white text-sm">✕</button>
+      </div>
+      <form onsubmit="saveEditedProfile(event)" class="space-y-3">
+        <div>
+          <label id="editNameLabel" class="block text-xs text-zinc-400 mb-1">Prénom / Pseudo</label>
+          <input id="editMemberName" type="text" required class="w-full bg-bg border border-border rounded-lg px-3 py-2 text-sm text-white focus:outline-none focus:border-emerald-500">
+        </div>
+        <div>
+          <label id="editRoleLabel" class="block text-xs text-zinc-400 mb-1">Rôle</label>
+          <input id="editMemberRole" type="text" class="w-full bg-bg border border-border rounded-lg px-3 py-2 text-sm text-white focus:outline-none focus:border-emerald-500">
+        </div>
+        <div>
+          <label id="editColorLabel" class="block text-xs text-zinc-400 mb-1">Couleur d'avatar</label>
+          <select id="editMemberColor" class="w-full bg-bg border border-border rounded-lg px-3 py-2 text-sm text-white">
+            <option value="bg-emerald-600">Emerald / Émeraude</option>
+            <option value="bg-purple-600">Purple / Violet</option>
+            <option value="bg-sky-600">Sky / Bleu</option>
+            <option value="bg-amber-600">Amber / Ambre</option>
+            <option value="bg-rose-600">Rose</option>
+          </select>
+        </div>
+        <div class="pt-3 flex items-center justify-between gap-2 border-t border-border/60">
+          <button id="deleteProfileBtn" type="button" onclick="deleteCurrentProfile()" class="px-3 py-1.5 text-xs font-medium text-rose-400 hover:text-rose-300 hover:bg-rose-950/40 rounded-lg transition">
+            Supprimer
+          </button>
+          <div class="flex gap-2">
+            <button id="editCancelBtn" type="button" onclick="closeEditProfileModal()" class="px-3 py-1.5 text-xs text-zinc-400 hover:text-white">Annuler</button>
+            <button id="editSaveBtn" type="submit" class="px-4 py-1.5 bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-medium rounded-lg">Enregistrer</button>
+          </div>
+        </div>
+      </form>
+    </div>
+  </div>
+
   <script type="module">
     import { initializeApp } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js";
-    import { getFirestore, doc, setDoc, onSnapshot, collection } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js";
+    import { getFirestore, doc, setDoc, deleteDoc, onSnapshot, collection } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js";
 
     const firebaseConfig = {
       apiKey: "AIzaSyBGHXel5A3d6w0sy3FDY4CPOhAp6euco9s",
@@ -223,6 +266,7 @@
         editionBadge: "ÉQUIPE",
         syncLive: "● Sync Équipe Temps Réel",
         syncLocal: "● Mode Local",
+        editMember: "✎ Éditer",
         addMember: "+ Membre",
         strategicLabel: "Signal stratégique du jour",
         updatedPrefix: "Mis à jour • ",
@@ -260,12 +304,18 @@
         modalRolePlaceholder: "Ex: Management, Publishing, A&R...",
         modalColorLabel: "Couleur d'avatar",
         modalCancel: "Annuler",
-        modalSubmit: "Créer le profil"
+        modalSubmit: "Créer le profil",
+        editModalTitle: "Modifier le profil",
+        deleteProfile: "Supprimer",
+        editSave: "Enregistrer",
+        confirmDelete: (name) => `Supprimer définitivement le profil « ${name} » ?`,
+        lastProfileAlert: "Impossible de supprimer le dernier profil restant."
       },
       en: {
         editionBadge: "TEAM",
         syncLive: "● Real-Time Team Sync",
         syncLocal: "● Local Mode",
+        editMember: "✎ Edit",
         addMember: "+ Member",
         strategicLabel: "Daily Strategic Signal",
         updatedPrefix: "Updated • ",
@@ -303,7 +353,12 @@
         modalRolePlaceholder: "e.g. Management, Publishing, A&R...",
         modalColorLabel: "Avatar Color",
         modalCancel: "Cancel",
-        modalSubmit: "Create Profile"
+        modalSubmit: "Create Profile",
+        editModalTitle: "Edit Profile",
+        deleteProfile: "Delete",
+        editSave: "Save",
+        confirmDelete: (name) => `Permanently delete profile "${name}"?`,
+        lastProfileAlert: "Cannot delete the last remaining profile."
       }
     };
 
@@ -349,6 +404,7 @@
 
       document.getElementById("editionBadge").textContent = t("editionBadge");
       document.getElementById("syncBadge").textContent = state.isSynced ? t("syncLive") : t("syncLocal");
+      document.getElementById("editMemberBtn").textContent = t("editMember");
       document.getElementById("addMemberBtn").textContent = t("addMember");
       document.getElementById("strategicLabel").textContent = t("strategicLabel");
 
@@ -389,6 +445,14 @@
       document.getElementById("modalColorLabel").textContent = t("modalColorLabel");
       document.getElementById("modalCancelBtn").textContent = t("modalCancel");
       document.getElementById("modalSubmitBtn").textContent = t("modalSubmit");
+
+      document.getElementById("editModalTitle").textContent = t("editModalTitle");
+      document.getElementById("editNameLabel").textContent = t("modalNameLabel");
+      document.getElementById("editRoleLabel").textContent = t("modalRoleLabel");
+      document.getElementById("editColorLabel").textContent = t("modalColorLabel");
+      document.getElementById("deleteProfileBtn").textContent = t("deleteProfile");
+      document.getElementById("editCancelBtn").textContent = t("modalCancel");
+      document.getElementById("editSaveBtn").textContent = t("editSave");
     }
 
     async function loadDailyJson() {
@@ -421,7 +485,7 @@
     }, () => {
       state.isSynced = false;
       const badge = document.getElementById("syncBadge");
-      badge.className = "hidden lg:inline-flex items-center gap-1.5 text-[11px] font-mono px-2.5 py-1 rounded-full bg-amber-950/60 border border-amber-700/50 text-amber-400";
+      badge.className = "hidden xl:inline-flex items-center gap-1.5 text-[11px] font-mono px-2.5 py-1 rounded-full bg-amber-950/60 border border-amber-700/50 text-amber-400";
       renderAll();
     });
 
@@ -429,7 +493,9 @@
       localStorage.setItem("sr_profiles", JSON.stringify(state.profiles));
       localStorage.setItem("sr_active_profile", state.activeProfileId);
       const active = state.profiles[state.activeProfileId];
-      await setDoc(doc(db, "team_profiles", active.id), active);
+      if (active && state.isSynced) {
+        await setDoc(doc(db, "team_profiles", active.id), active);
+      }
     }
 
     window.switchProfile = (id) => {
@@ -440,6 +506,55 @@
 
     window.openNewProfileModal = () => document.getElementById("profileModal").classList.remove("hidden");
     window.closeNewProfileModal = () => document.getElementById("profileModal").classList.add("hidden");
+
+    window.openEditProfileModal = () => {
+      const active = state.profiles[state.activeProfileId];
+      if (!active) return;
+      document.getElementById("editMemberName").value = active.name || "";
+      document.getElementById("editMemberRole").value = active.role || "";
+      document.getElementById("editMemberColor").value = active.color || "bg-emerald-600";
+      document.getElementById("editProfileModal").classList.remove("hidden");
+    };
+
+    window.closeEditProfileModal = () => document.getElementById("editProfileModal").classList.add("hidden");
+
+    window.saveEditedProfile = async (e) => {
+      e.preventDefault();
+      const active = state.profiles[state.activeProfileId];
+      if (!active) return;
+      const name = document.getElementById("editMemberName").value.trim();
+      const role = document.getElementById("editMemberRole").value.trim() || (state.lang === "en" ? "Team" : "Équipe");
+      const color = document.getElementById("editMemberColor").value;
+      if (!name) return;
+      active.name = name;
+      active.role = role;
+      active.color = color;
+      await persistProfiles();
+      closeEditProfileModal();
+      renderAll();
+    };
+
+    window.deleteCurrentProfile = async () => {
+      const ids = Object.keys(state.profiles);
+      if (ids.length <= 1) {
+        alert(t("lastProfileAlert"));
+        return;
+      }
+      const currentId = state.activeProfileId;
+      const currentName = state.profiles[currentId]?.name || currentId;
+      if (!confirm(t("confirmDelete", currentName))) return;
+
+      delete state.profiles[currentId];
+      state.activeProfileId = Object.keys(state.profiles)[0];
+      localStorage.setItem("sr_profiles", JSON.stringify(state.profiles));
+      localStorage.setItem("sr_active_profile", state.activeProfileId);
+
+      if (state.isSynced) {
+        try { await deleteDoc(doc(db, "team_profiles", currentId)); } catch (_) {}
+      }
+      closeEditProfileModal();
+      renderAll();
+    };
 
     window.createProfile = async (e) => {
       e.preventDefault();
@@ -485,7 +600,7 @@
       if (profile.watchlist[trendId]) {
         delete profile.watchlist[trendId];
       } else {
-        const trendObj = state.trends.find(t => t.id === trendId) || {};
+        const trendObj = state.trends.find(item => item.id === trendId) || {};
         const note = prompt(t("promptNote"), "") || "";
         profile.watchlist[trendId] = {
           savedAt: new Date().toLocaleDateString(state.lang === "en" ? "en-US" : "fr-FR"),
@@ -531,6 +646,7 @@
       ).join("");
 
       const active = state.profiles[state.activeProfileId];
+      if (!active) return;
       const avatar = document.getElementById("activeAvatar");
       avatar.textContent = active.name.charAt(0).toUpperCase();
       avatar.className = `w-6 h-6 rounded-full ${active.color} text-white text-xs font-bold flex items-center justify-center`;
@@ -551,7 +667,7 @@
     }
 
     function renderTrends() {
-      const active = state.profiles[state.activeProfileId];
+      const active = state.profiles[state.activeProfileId] || { searches: [], watchlist: {} };
       const { region, platform, indieOnly, myMatchesOnly, query } = state.filters;
       const isEn = state.lang === "en";
 
@@ -616,7 +732,7 @@
 
     function renderWatchlist() {
       const container = document.getElementById("watchlistContainer");
-      const active = state.profiles[state.activeProfileId];
+      const active = state.profiles[state.activeProfileId] || { watchlist: {} };
       let items = [];
 
       if (state.watchlistScope === "MINE") {
@@ -654,7 +770,7 @@
 
     function renderPodcasts() {
       const container = document.getElementById("podcastsContainer");
-      const active = state.profiles[state.activeProfileId];
+      const active = state.profiles[state.activeProfileId] || { searches: [] };
       const isEn = state.lang === "en";
 
       if (!state.podcasts.length) {
