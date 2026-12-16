@@ -9,6 +9,8 @@ from google.genai import types
 
 client = genai.Client(api_key=os.environ["GEMINI_API_KEY"])
 YOUTUBE_API_KEY = os.environ.get("YOUTUBE_API_KEY", "").strip()
+APIFY_TOKEN = os.environ.get("APIFY_TOKEN", "").strip()
+APIFY_TIKTOK_ACTOR_ID = os.environ.get("APIFY_TIKTOK_ACTOR_ID", "clockworks~tiktok-scraper").strip()
 
 PODCAST_FEEDS = [
     {"name": "The MBW Podcast", "url": "https://media.rss.com/music-business-worldwide/feed.xml", "lang": "EN"},
@@ -55,7 +57,7 @@ def fetch_youtube_music_fr():
             "part": "snippet,statistics",
             "chart": "mostPopular",
             "regionCode": "FR",
-            "videoCategoryId": "10",  # Catégorie Musique
+            "videoCategoryId": "10",
             "maxResults": 12,
             "key": YOUTUBE_API_KEY,
         }
@@ -78,31 +80,72 @@ def fetch_youtube_music_fr():
         return []
 
 
+def fetch_tiktok_apify():
+    if not APIFY_TOKEN:
+        return []
+    try:
+        endpoint = f"https://api.apify.com/v2/acts/{APIFY_TIKTOK_ACTOR_ID}/run-sync-get-dataset-items"
+        payload = {
+            "hashtags": ["musique", "sondujour", "afrohouse", "rapfr", "popfr"],
+            "resultsPerPage": 4,
+            "shouldDownloadVideos": False,
+        }
+        r = requests.post(
+            endpoint,
+            params={"token": APIFY_TOKEN},
+            json=payload,
+            timeout=90,
+        )
+        r.raise_for_status()
+        rows = r.json() if isinstance(r.json(), list) else []
+        extracted = []
+        for item in rows[:20]:
+            music_info = item.get("musicMeta") or {}
+            extracted.append({
+                "desc": (item.get("text") or item.get("desc") or "")[:180],
+                "author": (item.get("authorMeta") or {}).get("name", ""),
+                "song_title": music_info.get("musicName", ""),
+                "song_author": music_info.get("musicAuthor", ""),
+                "plays": item.get("playCount", ""),
+                "likes": item.get("diggCount", ""),
+            })
+        return extracted
+    except Exception as e:
+        print(f"Erreur Apify TikTok: {e}")
+        return []
+
+
 def generate_daily_briefing():
     raw_podcasts = fetch_latest_podcasts()
     yt_fr = fetch_youtube_music_fr()
+    tiktok_items = fetch_tiktok_apify()
     today_str = datetime.date.today().strftime("%Y-%m-%d")
 
     prompt = f"""
-    Tu es un analyste A&R, Publishing et Music Business senior basé à Paris.
+    Tu es un analyste A&R, Publishing et Music Business senior basé à Paris, parfaitement bilingue français/anglais.
     Nous sommes le {today_str}.
 
-    1. Voici les derniers épisodes de podcasts industrie musicale :
+    1. Derniers épisodes de podcasts industrie musicale :
     {json.dumps(raw_podcasts, ensure_ascii=False)}
 
-    2. Voici les vidéos musique populaires en France sur YouTube (si vide, appuie-toi sur ta veille du marché FR/EU) :
+    2. Tendances YouTube Musique / Shorts France :
     {json.dumps(yt_fr, ensure_ascii=False)}
 
-    Génère un objet JSON valide respectant strictement cette structure :
+    3. Extraits TikTok collectés via Apify :
+    {json.dumps(tiktok_items, ensure_ascii=False)}
+
+    Génère un objet JSON valide bilingue (français et anglais) respectant strictement cette structure :
     {{
       "updated_at": "{today_str} 06:00",
-      "radar_notes": "Synthèse stratégique en 2 phrases des signaux faibles du jour en France et en Europe (édition, catalogues, formats courts).",
+      "radar_notes": "Synthèse stratégique en 2 phrases en français.",
+      "radar_notes_en": "Strategic summary in 2 sentences in natural music-industry English.",
       "podcasts": [
         {{
           "podcast": "Nom du podcast",
           "episode": "Titre de l'épisode",
           "lang": "FR ou EN",
-          "key_takeaways": ["Point clé 1", "Point clé 2"]
+          "key_takeaways": ["Point clé 1 en français", "Point clé 2 en français"],
+          "key_takeaways_en": ["Key takeaway 1 in English", "Key takeaway 2 in English"]
         }}
       ],
       "trends": [
@@ -115,13 +158,15 @@ def generate_daily_briefing():
           "hashtag": "#hashtag_principal",
           "growth": "ex: +240% / 24h",
           "creations": "ex: 14,2K vidéos",
+          "creations_en": "ex: 14.2K videos",
           "indie": true,
           "genre": "Style musical",
-          "insight": "Analyse courte de la dynamique en France ou en Europe et opportunité édition/A&R."
+          "insight": "Analyse courte en français de la dynamique et opportunité édition/A&R.",
+          "insight_en": "Short analysis in English of the momentum and publishing/A&R opportunity."
         }}
       ]
     }}
-    Fournis entre 6 et 8 entrées variées dans "trends" couvrant France et Europe sur TikTok, IG Reels, YT Shorts et Threads.
+    Fournis entre 6 et 8 entrées dans "trends" couvrant France et Europe (TikTok, IG Reels, YT Shorts, Threads), en exploitant prioritairement les données réelles fournies ci-dessus quand elles sont présentes.
     """
 
     last_error = None
