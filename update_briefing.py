@@ -2,11 +2,13 @@ import os
 import json
 import time
 import datetime
+import requests
 import feedparser
 from google import genai
 from google.genai import types
 
 client = genai.Client(api_key=os.environ["GEMINI_API_KEY"])
+YOUTUBE_API_KEY = os.environ.get("YOUTUBE_API_KEY", "").strip()
 
 PODCAST_FEEDS = [
     {"name": "The MBW Podcast", "url": "https://media.rss.com/music-business-worldwide/feed.xml", "lang": "EN"},
@@ -36,64 +38,112 @@ def fetch_latest_podcasts():
                     "lang": feed_info["lang"],
                     "title": latest.get("title", "Sans titre"),
                     "published": latest.get("published", ""),
-                    "summary_raw": latest.get("summary", "")[:2500],
+                    "summary_raw": latest.get("summary", "")[:2200],
                     "link": latest.get("link", ""),
                 })
         except Exception as e:
-            print(f"Erreur sur {feed_info['name']}: {e}")
+            print(f"Erreur podcast {feed_info['name']}: {e}")
     return episodes
+
+
+def fetch_youtube_music_fr():
+    if not YOUTUBE_API_KEY:
+        return []
+    try:
+        url = "https://www.googleapis.com/youtube/v3/videos"
+        params = {
+            "part": "snippet,statistics",
+            "chart": "mostPopular",
+            "regionCode": "FR",
+            "videoCategoryId": "10",  # Catégorie Musique
+            "maxResults": 12,
+            "key": YOUTUBE_API_KEY,
+        }
+        r = requests.get(url, params=params, timeout=15)
+        r.raise_for_status()
+        items = []
+        for idx, v in enumerate(r.json().get("items", []), start=1):
+            snip = v.get("snippet", {})
+            stats = v.get("statistics", {})
+            items.append({
+                "rank_fr": idx,
+                "title": snip.get("title", ""),
+                "channel": snip.get("channelTitle", ""),
+                "tags": (snip.get("tags") or [])[:6],
+                "views": stats.get("viewCount", ""),
+            })
+        return items
+    except Exception as e:
+        print(f"Erreur YouTube API: {e}")
+        return []
 
 
 def generate_daily_briefing():
     raw_podcasts = fetch_latest_podcasts()
+    yt_fr = fetch_youtube_music_fr()
     today_str = datetime.date.today().strftime("%Y-%m-%d")
 
     prompt = f"""
     Tu es un analyste A&R, Publishing et Music Business senior basé à Paris.
     Nous sommes le {today_str}.
-    Voici les derniers épisodes des podcasts de l'industrie musicale :
+
+    1. Voici les derniers épisodes de podcasts industrie musicale :
     {json.dumps(raw_podcasts, ensure_ascii=False)}
 
-    Génère un objet JSON valide contenant exactement cette structure :
+    2. Voici les vidéos musique populaires en France sur YouTube (si vide, appuie-toi sur ta veille du marché FR/EU) :
+    {json.dumps(yt_fr, ensure_ascii=False)}
+
+    Génère un objet JSON valide respectant strictement cette structure :
     {{
       "updated_at": "{today_str} 06:00",
+      "radar_notes": "Synthèse stratégique en 2 phrases des signaux faibles du jour en France et en Europe (édition, catalogues, formats courts).",
       "podcasts": [
         {{
           "podcast": "Nom du podcast",
-          "episode": "Titre traduit ou original",
+          "episode": "Titre de l'épisode",
           "lang": "FR ou EN",
-          "link": "URL",
-          "key_takeaways": [
-            "Point actionnable 1 orienté business/édition/streaming",
-            "Point actionnable 2"
-          ]
+          "key_takeaways": ["Point clé 1", "Point clé 2"]
         }}
       ],
-      "radar_notes": "Une synthèse stratégique en 2 phrases des signaux faibles du jour pour un éditeur/manager indépendant en France et en Europe."
+      "trends": [
+        {{
+          "id": "tr_1",
+          "title": "Titre du morceau ou trend",
+          "artist": "Nom artiste ou créateur",
+          "region": "FR ou EU",
+          "platform": "TikTok ou IG Reels ou YT Shorts ou Threads",
+          "hashtag": "#hashtag_principal",
+          "growth": "ex: +240% / 24h",
+          "creations": "ex: 14,2K vidéos",
+          "indie": true,
+          "genre": "Style musical",
+          "insight": "Analyse courte de la dynamique en France ou en Europe et opportunité édition/A&R."
+        }}
+      ]
     }}
+    Fournis entre 6 et 8 entrées variées dans "trends" couvrant France et Europe sur TikTok, IG Reels, YT Shorts et Threads.
     """
 
     last_error = None
     for model_name in MODELS_TO_TRY:
         for attempt in range(1, 3):
             try:
-                print(f"Essai avec {model_name} (tentative {attempt}/2)...")
                 response = client.models.generate_content(
                     model=model_name,
                     contents=prompt,
                     config=types.GenerateContentConfig(
                         response_mime_type="application/json",
-                        temperature=0.3,
+                        temperature=0.35,
                     ),
                 )
-                briefing_data = json.loads(response.text)
+                data = json.loads(response.text)
                 with open("data.json", "w", encoding="utf-8") as f:
-                    json.dump(briefing_data, f, ensure_ascii=False, indent=2)
-                print(f"Briefing généré avec succès dans data.json via {model_name}")
+                    json.dump(data, f, ensure_ascii=False, indent=2)
+                print(f"OK via {model_name}")
                 return
             except Exception as e:
                 last_error = e
-                print(f"Échec {model_name} ({attempt}/2) : {e}")
+                print(f"Échec {model_name} ({attempt}/2): {e}")
                 time.sleep(5)
 
     raise last_error
