@@ -1,14 +1,14 @@
 {
   "updated_at": "2026-12-16 06:00",
-  "radar_notes": "Le marché français et européen fait face à une recrudescence des questionnements autour de la fraude au streaming et de la valorisation des catalogues indépendants. Les formats hybrides et la diversification des revenus, notamment via le live et la bande dessinée, s'imposent comme des relais de croissance incontournables pour les éditeurs.",
+  "radar_notes": "Le marché européen fait face à une recrudescence des débats sur la fraude au streaming et l'essor des valorisations d'outils IA génératifs comme ElevenLabs. En parallèle, les formats hybrides entre édition musicale et narration graphique s'imposent comme des leviers de diversification créative pertinents.",
   "podcasts": [
     {
       "podcast": "The MBW Podcast",
       "episode": "ElevenLabs vs. Suno, and the price of Spotify 'marketplace'",
       "lang": "EN",
       "key_takeaways": [
-        "Flambée de la valorisation d'ElevenLabs atteignant 33 milliards de dollars face à Suno.",
-        "Le Spotify Marketplace et le Discovery Mode deviennent des points de friction majeurs lors des renégociations de licences."
+        "La valorisation d'ElevenLabs atteint 33 milliards de dollars, dépassant Suno aux yeux des investisseurs.",
+        "Le Spotify Marketplace et Discovery Mode créent des tensions sur les futures renégociations de licences avec les labels."
       ]
     },
     {
@@ -16,8 +16,8 @@
       "episode": "How Dualtone Records Keeps Growing After 25 Years",
       "lang": "EN",
       "key_takeaways": [
-        "Importance des contrats en partage de profits nets (50/50) et d'une approche artistique à long terme.",
-        "Stratégie de limitation des sorties (8 à 10 albums par an) pour concentrer les budgets marketing sur l'audience possédée."
+        "Le label indépendant mise sur des accords de partage de profits nets (net profit deals) et une sélection stricte de 8 à 10 albums par an.",
+        "La construction d'une audience possédée et le ciblage publicitaire (TikTok Spark Codes) priment sur la simple viralité."
       ]
     },
     {
@@ -25,17 +25,17 @@
       "episode": "Ep. 276: Riley Green Plays Unheard Demos and Tells the Stories Behind Every Song",
       "lang": "EN",
       "key_takeaways": [
-        "Processus d'écriture ancré dans l'expérience live en bar pour capter l'attention d'un public non-acquis.",
-        "Importance du rôle de la NMPA dans la défense des droits des auteurs-compositeurs."
+        "L'importance de l'écriture enracinée dans l'expérience live en bar avant la conquête des charts nationaux.",
+        "Le rôle crucial de la NMPA dans la défense des droits des auteurs-compositeurs aux États-Unis."
       ]
     },
     {
       "podcast": "Trapital",
-      "episode": "Fake Streams: Music’ Billion-Dollar Problem That’s Hard to Fix",
+      "episode": "Fake Streams: Music’s Billion-Dollar Problem That’s Hard to Fix",
       "lang": "EN",
       "key_takeaways": [
-        "La fraude au streaming dopée à l'IA complexifie la répartition des royalties et pénalise les artistes indépendants.",
-        "Divergence d'incitations entre plateformes, distributeurs et labels pour éradiquer définitivement le problème."
+        "La fraude au streaming dopée à l'IA complexifie la répartition des royalties et fragilise les artistes indépendants lors des audits.",
+        "Les plateformes, distributeurs et labels affichent des incitations divergentes quant à l'éradication totale des faux streams."
       ]
     },
     {
@@ -43,102 +43,102 @@
       "episode": "Comment faire entendre la musique en bande dessinée ? On en discute avec des auteurs de BD.",
       "lang": "FR",
       "key_takeaways": [
-        "Exploration des passerelles entre le roman graphique, la BD et l'histoire des musiques.",
-        "Mutation des œuvres imprimées vers la scène à travers des concerts dessinés et des formats visuels innovants."
+        "Exploration des passerelles créatives entre la bande dessinée, le roman graphique et l'histoire des musiques.",
+        "L'extension du format papier vers la scène avec des concerts dessinés et des lectures musicales."
       ]
     }
   ],
   "trends": [
     {
       "id": "tr_1",
-      "title": "Chanson Rebelle (Version Acoustique)",
-      "artist": "Lina S.",
+      "title": "Nuit Électrique",
+      "artist": "Aria K",
       "region": "FR",
       "platform": "TikTok",
-      "hashtag": "#chansonfrancaise",
+      "hashtag": "#nuitelectrique",
       "growth": "+310% / 24h",
-      "creations": "18,4K vidéos",
+      "creations": "24,5K vidéos",
       "indie": true,
-      "genre": "Chanson / Folk",
-      "insight": "Forte résonance avec les discussions actuelles sur la BD et les récits intimes, propice aux synchronisations de romans graphiques."
+      "genre": "French Touch / Electro",
+      "insight": "Forte reprise de ce morceau par des créateurs lifestyle parisiens, offrant une belle opportunité de synchro pour les éditeurs indépendants."
     },
     {
       "id": "tr_2",
-      "title": "Nuit Parisienne",
-      "artist": "Kavinsky Vibes",
+      "title": "Chanson Rebelle",
+      "artist": "Les Vagabonds",
       "region": "FR",
       "platform": "IG Reels",
-      "hashtag": "#synthwave",
-      "growth": "+185% / 24h",
-      "creations": "9,2K vidéos",
-      "indie": false,
-      "genre": "Synthwave / Electronic",
-      "insight": "Utilisation massive par des créateurs de contenu lifestyle et automobile nocturne à Paris et Berlin."
+      "hashtag": "#chansonrebelle",
+      "growth": "+180% / 24h",
+      "creations": "12,1K vidéos",
+      "indie": true,
+      "genre": "Folk Acoustique",
+      "insight": "Aligné avec l'actualité des podcasts sur la BD et les récits contestataires, ce titre acoustique cartonne sur les reels narratifs."
     },
     {
       "id": "tr_3",
-      "title": "Nordic Breeze",
-      "artist": "Aurora L.",
+      "title": "Berlin Rain",
+      "artist": "Søren V",
       "region": "EU",
       "platform": "YT Shorts",
-      "hashtag": "#nordicnoir",
+      "hashtag": "#berlinrain",
       "growth": "+220% / 24h",
-      "creations": "12,1K vidéos",
+      "creations": "18,9K vidéos",
       "indie": true,
-      "genre": "Ambient Pop",
-      "insight": "Tendance forte sur les Shorts documentaires et les vlogs voyage en Scandinavie, opportunité de placement éditorial."
+      "genre": "Ambient / Techno",
+      "insight": "Tendance forte sur YouTube Shorts en Allemagne et Europe de l'Est pour accompagner des vlogs urbains minimalistes."
     },
     {
       "id": "tr_4",
-      "title": "Berlin Underground Loop",
-      "artist": "Techno Collective",
-      "region": "EU",
-      "platform": "TikTok",
-      "hashtag": "#berlintatechno",
-      "growth": "+275% / 24h",
-      "creations": "22,5K vidéos",
+      "title": "Café de Flore",
+      "artist": "Mona Lisa Sound",
+      "region": "FR",
+      "platform": "Threads",
+      "hashtag": "#cafedeflore",
+      "growth": "+150% / 24h",
+      "creations": "8,4K posts",
       "indie": true,
-      "genre": "Hard Techno",
-      "insight": "Viralité portée par les looks de fin de semaine et les recap de soirées underground dans les clubs européens."
+      "genre": "Jazz Manouche",
+      "insight": "Discussions textuelles virales sur Threads autour de la nostalgie parisienne, propulsant des extraits de jazz instrumental en fond sonore."
     },
     {
       "id": "tr_5",
-      "title": "Marseille Soleil",
-      "artist": "Julien M.",
-      "region": "FR",
-      "platform": "Threads",
-      "hashtag": "#rapfrancais",
-      "growth": "+195% / 24h",
-      "creations": "8,7K vidéos",
-      "indie": true,
-      "genre": "Rap / Melodic Trap",
-      "insight": "Discussion active sur les punchlines du morceau, créant un engagement textuel fort et des reprises de citations."
+      "title": "Nordic Horizons",
+      "artist": "Astrid Lind",
+      "region": "EU",
+      "platform": "TikTok",
+      "hashtag": "#nordichorizons",
+      "growth": "+290% / 24h",
+      "creations": "31,2K vidéos",
+      "indie": false,
+      "genre": "Neo-Classical",
+      "insight": "Le segment néo-classique scandinave continue de dominer les contenus de slow-living et de lecture en Europe du Nord."
     },
     {
       "id": "tr_6",
-      "title": "Iberian Sunset",
-      "artist": "Alba R.",
+      "title": "Madrid Sunset",
+      "artist": "Diego Morales",
       "region": "EU",
       "platform": "IG Reels",
-      "hashtag": "#flamencopop",
-      "growth": "+160% / 24h",
-      "creations": "11,0K vidéos",
-      "indie": false,
-      "genre": "Nuevo Flamenco",
-      "insight": "Croissance organique portée par le marché espagnol et sud-européen, idéal pour les playlists estivales anticipées."
+      "hashtag": "#madridsunset",
+      "growth": "+205% / 24h",
+      "creations": "15,6K vidéos",
+      "indie": true,
+      "genre": "Latin Pop / Indie",
+      "insight": "Succès grandissant sur les reels touristiques et estivaux anticipés, un signal A&R intéressant pour le crossover pop ibérique."
     },
     {
       "id": "tr_7",
-      "title": "Piano Intime",
-      "artist": "Théo D.",
+      "title": "Ligne 4",
+      "artist": "Métro Express",
       "region": "FR",
       "platform": "YT Shorts",
-      "hashtag": "#neoclassic",
+      "hashtag": "#ligne4",
       "growth": "+240% / 24h",
-      "creations": "15,3K vidéos",
+      "creations": "19,3K vidéos",
       "indie": true,
-      "genre": "Neo-Classical",
-      "insight": "Recherché massivement pour accompagner les vidéos de slow living et de lecture de bandes dessinées."
+      "genre": "Hip-Hop Lo-Fi",
+      "insight": "Utilisation massive de ce beat lo-fi par des bédéastes et illustrateurs français partageant leurs processus de création en accéléré."
     }
   ]
 }
