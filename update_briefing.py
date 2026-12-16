@@ -1,5 +1,6 @@
 import os
 import json
+import time
 import datetime
 import feedparser
 from google import genai
@@ -14,6 +15,12 @@ PODCAST_FEEDS = [
     {"name": "And The Writer Is...", "url": "https://feeds.acast.com/public/shows/05db9598-9baf-443a-ab69-21a77284c034", "lang": "EN"},
     {"name": "Trapital", "url": "https://feeds.megaphone.fm/ALIAL5947999035", "lang": "EN"},
     {"name": "Monte le Son", "url": "https://dans-le-tempo.podigee.io/feed/mp3", "lang": "FR"},
+]
+
+MODELS_TO_TRY = [
+    "gemini-3.5-flash-lite",
+    "gemini-2.5-flash-lite",
+    "gemini-3.5-flash",
 ]
 
 
@@ -66,20 +73,30 @@ def generate_daily_briefing():
     }}
     """
 
-    response = client.models.generate_content(
-        model="gemini-3.5-flash-lite",
-        contents=prompt,
-        config=types.GenerateContentConfig(
-            response_mime_type="application/json",
-            temperature=0.3,
-        ),
-    )
+    last_error = None
+    for model_name in MODELS_TO_TRY:
+        for attempt in range(1, 3):
+            try:
+                print(f"Essai avec {model_name} (tentative {attempt}/2)...")
+                response = client.models.generate_content(
+                    model=model_name,
+                    contents=prompt,
+                    config=types.GenerateContentConfig(
+                        response_mime_type="application/json",
+                        temperature=0.3,
+                    ),
+                )
+                briefing_data = json.loads(response.text)
+                with open("data.json", "w", encoding="utf-8") as f:
+                    json.dump(briefing_data, f, ensure_ascii=False, indent=2)
+                print(f"Briefing généré avec succès dans data.json via {model_name}")
+                return
+            except Exception as e:
+                last_error = e
+                print(f"Échec {model_name} ({attempt}/2) : {e}")
+                time.sleep(5)
 
-    briefing_data = json.loads(response.text)
-    with open("data.json", "w", encoding="utf-8") as f:
-        json.dump(briefing_data, f, ensure_ascii=False, indent=2)
-
-    print("Briefing généré avec succès dans data.json")
+    raise last_error
 
 
 if __name__ == "__main__":
