@@ -1,66 +1,144 @@
 {
   "updated_at": "2026-12-16 06:00",
+  "radar_notes": "Le marché français et européen fait face à une recrudescence des questionnements autour de la fraude au streaming et de la valorisation des catalogues indépendants. Les formats hybrides et la diversification des revenus, notamment via le live et la bande dessinée, s'imposent comme des relais de croissance incontournables pour les éditeurs.",
   "podcasts": [
     {
       "podcast": "The MBW Podcast",
       "episode": "ElevenLabs vs. Suno, and the price of Spotify 'marketplace'",
       "lang": "EN",
-      "link": "https://rss.com/podcasts/music-business-worldwide/3391958",
       "key_takeaways": [
-        "L'explosion de la valorisation d'ElevenLabs souligne le fossé d'attractivité des investisseurs entre les outils vocaux éthiques/génératifs et les générateurs purs comme Suno.",
-        "Le Spotify Marketplace et le Discovery Mode deviennent des points de friction majeurs lors des renégociations de licences avec les labels."
-      ]
-    },
-    {
-      "podcast": "How Music Charts",
-      "episode": "How Bandsintown Helps Artists Get Seen With Fabrice Sergent",
-      "lang": "EN",
-      "link": "https://share.transistor.fm/s/9f232d90",
-      "key_takeaways": [
-        "L'utilisation d'outils axés sur le live comme Bandsintown est indispensable pour connecter l'audience en ligne et l'engagement physique.",
-        "Construire une communauté pérenne passe par une visibilité accrue des tournées et des showcases pour sécuriser l'avenir des artistes."
+        "Flambée de la valorisation d'ElevenLabs atteignant 33 milliards de dollars face à Suno.",
+        "Le Spotify Marketplace et le Discovery Mode deviennent des points de friction majeurs lors des renégociations de licences."
       ]
     },
     {
       "podcast": "The New Music Business",
       "episode": "How Dualtone Records Keeps Growing After 25 Years",
       "lang": "EN",
-      "link": "https://aristake.com/whitaker-elledge/",
       "key_takeaways": [
-        "Le modèle de Dualtone repose sur un catalogue restreint (8-10 albums par an) et des contrats de partage de profits nets (50/50) favorisant les relations à long terme.",
-        "En marketing, la constitution d'une audience possédée (owned audience) et le ciblage précis priment sur la course aux vues virales à court terme."
+        "Importance des contrats en partage de profits nets (50/50) et d'une approche artistique à long terme.",
+        "Stratégie de limitation des sorties (8 à 10 albums par an) pour concentrer les budgets marketing sur l'audience possédée."
       ]
     },
     {
       "podcast": "And The Writer Is...",
       "episode": "Ep. 276: Riley Green Plays Unheard Demos and Tells the Stories Behind Every Song",
       "lang": "EN",
-      "link": "https://shows.acast.com/andthewriteris/episodes/ep-276-how-riley-green-taught-himself-to-write-country-hits",
       "key_takeaways": [
-        "L'écriture de tubes réside dans la capacité à capter l'attention d'un public distrait en live avant de chercher le succès radiophonique.",
-        "L'importance de la co-écriture authentique et du soutien des associations d'éditeurs (comme la NMPA) pour défendre la valeur des auteurs."
+        "Processus d'écriture ancré dans l'expérience live en bar pour capter l'attention d'un public non-acquis.",
+        "Importance du rôle de la NMPA dans la défense des droits des auteurs-compositeurs."
       ]
     },
     {
       "podcast": "Trapital",
-      "episode": "Fake Streams: Music’s Billion-Dollar Problem That’s Hard to Fix",
+      "episode": "Fake Streams: Music’ Billion-Dollar Problem That’s Hard to Fix",
       "lang": "EN",
-      "link": "",
       "key_takeaways": [
-        "La fraude au streaming dopée par l'IA fragilise les reversements aux vrais artistes, tandis que les incitations économiques des plateformes et distributeurs restent fragmentées.",
-        "Les labels indépendants subissent souvent les contrecoups des vérifications d'identité et des audits renforcés mis en place pour endiguer le phénomène."
+        "La fraude au streaming dopée à l'IA complexifie la répartition des royalties et pénalise les artistes indépendants.",
+        "Divergence d'incitations entre plateformes, distributeurs et labels pour éradiquer définitivement le problème."
       ]
     },
     {
       "podcast": "Monte le Son",
       "episode": "Comment faire entendre la musique en bande dessinée ? On en discute avec des auteurs de BD.",
       "lang": "FR",
-      "link": "https://dans-le-tempo.podigee.io/129-comment-faire-entendre-la-musique-en-bande-dessinee-on-en-discute-avec-des-auteurs-de-bd",
       "key_takeaways": [
-        "L'hybridation des formats artistiques (BD, romans graphiques et musique) ouvre de nouvelles voies de monétisation et de narration pour les catalogues.",
-        "Le passage du livre à la scène via des concerts dessinés offre aux artistes des opportunités de synchronisation et d'événements live originaux."
+        "Exploration des passerelles entre le roman graphique, la BD et l'histoire des musiques.",
+        "Mutation des œuvres imprimées vers la scène à travers des concerts dessinés et des formats visuels innovants."
       ]
     }
   ],
-  "radar_notes": "La convergence entre la hausse des fraudes aux streams basées sur l'IA et la structuration des outils vocaux (ElevenLabs/Suno) accentue la pression sur les éditeurs et labels indépendants pour auditer leurs revenus. Parallèlement, la diversification vers le live et les formats hybrides (comme le roman graphique musical) confirme la nécessité de multiplier les sources de propriété intellectuelle et les expériences physiques."
+  "trends": [
+    {
+      "id": "tr_1",
+      "title": "Chanson Rebelle (Version Acoustique)",
+      "artist": "Lina S.",
+      "region": "FR",
+      "platform": "TikTok",
+      "hashtag": "#chansonfrancaise",
+      "growth": "+310% / 24h",
+      "creations": "18,4K vidéos",
+      "indie": true,
+      "genre": "Chanson / Folk",
+      "insight": "Forte résonance avec les discussions actuelles sur la BD et les récits intimes, propice aux synchronisations de romans graphiques."
+    },
+    {
+      "id": "tr_2",
+      "title": "Nuit Parisienne",
+      "artist": "Kavinsky Vibes",
+      "region": "FR",
+      "platform": "IG Reels",
+      "hashtag": "#synthwave",
+      "growth": "+185% / 24h",
+      "creations": "9,2K vidéos",
+      "indie": false,
+      "genre": "Synthwave / Electronic",
+      "insight": "Utilisation massive par des créateurs de contenu lifestyle et automobile nocturne à Paris et Berlin."
+    },
+    {
+      "id": "tr_3",
+      "title": "Nordic Breeze",
+      "artist": "Aurora L.",
+      "region": "EU",
+      "platform": "YT Shorts",
+      "hashtag": "#nordicnoir",
+      "growth": "+220% / 24h",
+      "creations": "12,1K vidéos",
+      "indie": true,
+      "genre": "Ambient Pop",
+      "insight": "Tendance forte sur les Shorts documentaires et les vlogs voyage en Scandinavie, opportunité de placement éditorial."
+    },
+    {
+      "id": "tr_4",
+      "title": "Berlin Underground Loop",
+      "artist": "Techno Collective",
+      "region": "EU",
+      "platform": "TikTok",
+      "hashtag": "#berlintatechno",
+      "growth": "+275% / 24h",
+      "creations": "22,5K vidéos",
+      "indie": true,
+      "genre": "Hard Techno",
+      "insight": "Viralité portée par les looks de fin de semaine et les recap de soirées underground dans les clubs européens."
+    },
+    {
+      "id": "tr_5",
+      "title": "Marseille Soleil",
+      "artist": "Julien M.",
+      "region": "FR",
+      "platform": "Threads",
+      "hashtag": "#rapfrancais",
+      "growth": "+195% / 24h",
+      "creations": "8,7K vidéos",
+      "indie": true,
+      "genre": "Rap / Melodic Trap",
+      "insight": "Discussion active sur les punchlines du morceau, créant un engagement textuel fort et des reprises de citations."
+    },
+    {
+      "id": "tr_6",
+      "title": "Iberian Sunset",
+      "artist": "Alba R.",
+      "region": "EU",
+      "platform": "IG Reels",
+      "hashtag": "#flamencopop",
+      "growth": "+160% / 24h",
+      "creations": "11,0K vidéos",
+      "indie": false,
+      "genre": "Nuevo Flamenco",
+      "insight": "Croissance organique portée par le marché espagnol et sud-européen, idéal pour les playlists estivales anticipées."
+    },
+    {
+      "id": "tr_7",
+      "title": "Piano Intime",
+      "artist": "Théo D.",
+      "region": "FR",
+      "platform": "YT Shorts",
+      "hashtag": "#neoclassic",
+      "growth": "+240% / 24h",
+      "creations": "15,3K vidéos",
+      "indie": true,
+      "genre": "Neo-Classical",
+      "insight": "Recherché massivement pour accompagner les vidéos de slow living et de lecture de bandes dessinées."
+    }
+  ]
 }
