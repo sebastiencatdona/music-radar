@@ -1,32 +1,45 @@
 {
-  "updated_at": "2026-12-16 06:00",
-  "radar_notes": "Le marché musical s'articule aujourd'hui autour de la monétisation de l'IA, de la lutte contre la fraude aux streams et des stratégies long terme portées par les labels indépendants. Les passerelles entre la bande dessinée et la culture musicale ouvrent également de nouvelles pistes créatives et transversales.",
-  "radar_notes_en": "The music market currently revolves around AI monetization, the fight against streaming fraud, and long-term artist development strategies led by independent labels. Cross-disciplinary synergies between graphic novels and music are also unlocking fresh creative and cultural pathways.",
+  "updated_at": "2026-12-17 06:00",
+  "radar_notes": "La monétisation équitable et la lutte contre le streaming frauduleux deviennent des enjeux centraux de négociation entre ayants droit et plateformes à l'approche des échéances de 2027. Dans le même temps, les artistes indépendants tirent parti des sonorités hybrides (Afro House, French Jersey) pour capter l'attention sur les formats courts.",
+  "radar_notes_en": "Fair monetization and the crackdown on streaming fraud are taking center stage in licensing negotiations between rights holders and platforms ahead of 2027 deadlines. Concurrently, independent artists are leveraging hybrid soundscapes like Afro House and French Jersey to drive viral engagement on short-form platforms.",
   "podcasts": [
     {
       "podcast": "The MBW Podcast",
       "episode": "ElevenLabs vs. Suno, and the price of Spotify 'marketplace'",
       "lang": "EN",
       "key_takeaways": [
-        "ElevenLabs affiche une valorisation estimée à 33 milliards de dollars, surpassant largement Suno aux yeux des investisseurs.",
-        "Le mode Découverte et la place de marché de Spotify s'annoncent comme des points de tension majeurs lors des prochaines négociations de licences."
+        "Évaluation d'ElevenLabs à 33 milliards de dollars en raison de ses applications B2B de synthèse vocale, perçue comme plus robuste que Suno.",
+        "Les concessions tarifaires de Spotify Marketplace et Discovery Mode risquent de devenir un point de tension majeur lors des prochaines re-négociations de licences avec les labels et éditeurs."
       ],
       "key_takeaways_en": [
-        "ElevenLabs has surged to a reported $33bn valuation, capturing stronger investor confidence compared to Suno.",
-        "Spotify's Discovery Mode and Marketplace dynamics are set to become major flashpoints in upcoming label licensing renegotiations."
+        "ElevenLabs' reported $33B valuation reflects strong B2B voice AI use cases compared to consumer-facing platforms like Suno.",
+        "Spotify Marketplace and Discovery Mode margin concessions could become a critical flashpoint during upcoming licensing renegotiations with labels and publishers."
+      ]
+    },
+    {
+      "podcast": "How Music Charts",
+      "episode": "How Bandsintown Helps Artists Get Seen With Fabrice Sergent",
+      "lang": "EN",
+      "key_takeaways": [
+        "L'importance pour les artistes de centraliser leurs données de tournée et d'engagement direct avec les fans pour construire une carrière pérenne.",
+        "Comment les outils Bandsintown aident à convertir l'audience de streaming en ventes de billets de concert."
+      ],
+      "key_takeaways_en": [
+        "Importance of centralizing tour data and direct fan engagement to build a sustainable long-term artist career.",
+        "How Bandsintown suite of tools helps bridge the gap between streaming engagement and live concert ticket sales."
       ]
     },
     {
       "podcast": "The New Music Business",
-      "episode": "How Dualtone Records Keeps Growing After 25 Years",
+      "episode": "How Dawn Richard Navigates Her Career as a DIY Artist",
       "lang": "EN",
       "key_takeaways": [
-        "Dualtone célèbre ses 25 ans en misant sur des contrats de partage de profits nets et une sélection rigoureuse de 8 à 10 albums par an.",
-        "Construire une audience possédée et nouer des relations à long terme s'avère bien plus pérenne que de courir après la viralité éphémère."
+        "Séparation stricte des droits d'exécution et des redevances mécaniques, et nécessité de déclarer ses œuvres auprès de The MLC avant la redistribution des impayés au prorata des parts de marché dès avril 2027.",
+        "Gestion des clés de répartition (splits) et négociation de contrat en indépendant après avoir quitté le système des majors."
       ],
       "key_takeaways_en": [
-        "Dualtone celebrates 25 years focusing on net-profit deals and a curated roster releasing only 8-10 albums annually.",
-        "Building an owned fan base and long-term artist development outweigh the fleeting pursuit of viral social media views."
+        "Clear distinction between performance and mechanical royalties, highlighting the urgency to claim songs with The MLC before unclaimed royalties are distributed by market share in April 2027.",
+        "Managing publishing split conversations and mastering independent business strategy after transitioning away from major label contracts."
       ]
     },
     {
@@ -34,12 +47,12 @@
       "episode": "Ep. 276: Riley Green Plays Unheard Demos and Tells the Stories Behind Every Song",
       "lang": "EN",
       "key_takeaways": [
-        "Riley Green partage la genèse de ses succès country et l'importance d'accrocher l'attention d'un public de bar difficile.",
-        "L'épisode met en lumière le travail d'écriture authentique et le rôle protecteur de la NMPA pour les auteurs-compositeurs."
+        "L'art de tester ses morceaux en live dans les bars pour ajuster le songwriting en fonction des réactions spontanées du public.",
+        "Déconstruction des processus de co-écriture à Nashville et passage des maquettes de travail aux tubes radio No. 1."
       ],
       "key_takeaways_en": [
-        "Riley Green breaks down the songwriting process behind major country hits and winning over tough live audiences.",
-        "The episode highlights authentic lyric-driven creation and underscores the NMPA's advocacy role for songwriters."
+        "The art of testing songs live in bar settings to refine songwriting based on direct, unvarnished audience reaction.",
+        "Deconstructing the Nashville co-writing process and transitioning original work tapes into country radio No. 1 hits."
       ]
     },
     {
@@ -47,12 +60,12 @@
       "episode": "Fake Streams: Music’s Billion-Dollar Problem That’s Hard to Fix",
       "lang": "EN",
       "key_takeaways": [
-        "La fraude au streaming, amplifiée par l'IA, détourne des redevances massives et révèle des divergences d'intérêts entre plateformes, distributeurs et labels.",
-        "La mise en place d'audits indépendants et de contrôles d'identité devient cruciale pour protéger les artistes indépendants."
+        "La fraude au streaming détourne des milliards de royalties et s'industrialise via les outils d'IA générative.",
+        "Divergence d'intérêts entre plateformes, distributeurs et majors, rendant les contrôles d'identité et audits indépendants complexes à imposer sans léser les artistes indés."
       ],
       "key_takeaways_en": [
-        "Streaming fraud scaled by AI diverts massive royalties, exposing misaligned incentives across platforms, distributors, and labels.",
-        "Implementing independent audits and identity verification is becoming critical to protect genuine independent artists."
+        "Streaming fraud diverts massive royalty pools away from real creators, with generative AI making industrial-scale fraud easier.",
+        "Conflicting incentives between DSPs, distributors, and labels make identity checks and audits difficult to implement without unfairly impacting independent artists."
       ]
     },
     {
@@ -60,120 +73,105 @@
       "episode": "Comment faire entendre la musique en bande dessinée ? On en discute avec des auteurs de BD.",
       "lang": "FR",
       "key_takeaways": [
-        "Une exploration des passerelles entre la bande dessinée et la musique à travers le travail d'auteurs et illustrateurs reconnus.",
-        "Le passage de la page imprimée à la scène vivante avec des concerts dessinés réinvente la narration musicale."
+        "Exploration de la représentation visuelle du son et du rythme à travers la bande dessinée et les romans graphiques.",
+        "Développement de performances hybrides croisant concerts dessinés, projections et narration musicale sur scène."
       ],
       "key_takeaways_en": [
-        "An exploration of the creative bridges connecting graphic novels and music through the eyes of acclaimed authors and illustrators.",
-        "Translating printed page storytelling onto the live stage via illustrated concerts reinvents music-driven narratives."
+        "Exploring visual representations of sound, rhythm, and counter-cultures through comics and graphic novels.",
+        "Growth of hybrid live performances combining drawing, live music, and storytelling on stage."
       ]
     }
   ],
   "trends": [
     {
       "id": "tr_1",
-      "title": "Midnight Echoes",
-      "artist": "Clara Luciani & Friends",
+      "title": "Jolie Madame (Jersey Remix)",
+      "artist": "Kaza x DJ Naix",
       "region": "FR",
       "platform": "TikTok",
-      "hashtag": "#MidnightEchoes",
-      "growth": "+320% / 24h",
-      "creations": "28,5K vidéos",
-      "creations_en": "28.5K videos",
-      "indie": false,
-      "genre": "Variété Pop",
-      "insight": "Forte traction organique sur les transitions visuelles nocturnes, excellente opportunité pour le placement en playlists éditoriales françaises.",
-      "insight_en": "Strong organic traction on nighttime visual transitions, presenting a prime opportunity for French editorial playlisting."
+      "hashtag": "#jerseyfrance",
+      "growth": "+210% / 48h",
+      "creations": "34,2K vidéos",
+      "creations_en": "34.2K videos",
+      "indie": true,
+      "genre": "Jersey Club / Rap FR",
+      "insight": "Remix Jersey non officiel d'un classique R&B/Rap FR. Opportunité de clearance d'urgence pour édition et distribution officielle.",
+      "insight_en": "Unofficial Jersey Club flip of a French R&B/Rap classic. Urgent clearance opportunity for publishing and official digital distribution."
     },
     {
       "id": "tr_2",
-      "title": "Urban Horizon",
-      "artist": "Luidji vibes",
+      "title": "Nuit Blanche à Pigalle",
+      "artist": "Lilas",
       "region": "FR",
       "platform": "IG Reels",
-      "hashtag": "#UrbanHorizon",
-      "growth": "+190% / 24h",
-      "creations": "15,1K vidéos",
-      "creations_en": "15.1K videos",
+      "hashtag": "#chansonpop",
+      "growth": "+140% / 7d",
+      "creations": "18,5K vidéos",
+      "creations_en": "18.5K videos",
       "indie": true,
-      "genre": "Neo-Soul / Rap",
-      "insight": "Le groove mélancolique stimule l'utilisation des reels esthétiques urbains, idéal pour cibler les jeunes auditeurs en développement A&R.",
-      "insight_en": "Melancholic groove drives urban aesthetic reels, perfect for targeting young listeners in early A&R development."
+      "genre": "Indie Pop / Chanson",
+      "insight": "Titre mélancolique porté par des synthés 80s utilisé massivement sur des vlogs mode et lifestyle parisien. Forte valeur A&R signature.",
+      "insight_en": "Melancholic synth-pop track viral across Parisian fashion and lifestyle vlogs. High-value A&R signing candidate."
     },
     {
       "id": "tr_3",
-      "title": "Berlin Rain",
-      "artist": "KlangKult",
+      "title": "Sahara Rhythm",
+      "artist": "Amine & The Sound",
       "region": "EU",
       "platform": "TikTok",
-      "hashtag": "#BerlinRain",
-      "growth": "+280% / 24h",
-      "creations": "42,0K vidéos",
-      "creations_en": "42.0K videos",
+      "hashtag": "#afrohouse",
+      "growth": "+320% / 24h",
+      "creations": "52,0K vidéos",
+      "creations_en": "52.0K videos",
       "indie": true,
-      "genre": "Electro Techno / Ambient",
-      "insight": "Popularisé par la communauté clubbing européenne, ce titre bénéficie d'une viralité massive propice aux acquisitions de catalogues techno.",
-      "insight_en": "Popularized by the European clubbing community, this track enjoys massive virality ideal for targeted techno catalog acquisitions."
+      "genre": "Afro House / Deep Tech",
+      "insight": "Riff de piano hypnotique et percussions nord-africaines. Très fort potentiel d'exportation synchronisation et DJ sets clubbing Europe.",
+      "insight_en": "Hypnotic piano riff paired with North African percussion. Massive export potential for sync licensing and European club circuit."
     },
     {
       "id": "tr_4",
-      "title": "Nordic Waltz",
-      "artist": "Astrid Lind",
-      "region": "EU",
+      "title": "Baisers d'Été (Speed Up)",
+      "artist": "Clara Luciani (Fan Edit)",
+      "region": "FR",
       "platform": "YT Shorts",
-      "hashtag": "#NordicWaltz",
-      "growth": "+150% / 24h",
-      "creations": "9,8K vidéos",
-      "creations_en": "9.8K videos",
-      "indie": true,
-      "genre": "Neo-Classical",
-      "insight": "Utilisé en fond sonore pour des vlogs de voyage scandinaves, ce morceau montre un potentiel fort en synchronisation et publishing sync.",
-      "insight_en": "Used as background score for Scandinavian travel vlogs, showing strong synchronization and publishing sync potential."
+      "hashtag": "#speedupfr",
+      "growth": "+175% / 3d",
+      "creations": "12,8K vidéos",
+      "creations_en": "12.8K videos",
+      "indie": false,
+      "genre": "French Disco Pop",
+      "insight": "Tendance accélérée relançant le catalogue arrière. Opportunité pour le label principal de sortir une version Speed Up officielle.",
+      "insight_en": "Sped-up user trend driving catalog catalog streaming. Opportunity for primary label to claim and release official Sped-Up mix."
     },
     {
       "id": "tr_5",
-      "title": "Iberian Sunset",
-      "artist": "Mateo Silva",
+      "title": "Berlin Rain",
+      "artist": "Klaus & Kross",
       "region": "EU",
-      "platform": "IG Reels",
-      "hashtag": "#IberianSunset",
-      "growth": "+210% / 24h",
-      "creations": "18,4K vidéos",
-      "creations_en": "18.4K videos",
+      "platform": "Threads",
+      "hashtag": "#melodictechno",
+      "growth": "+95% / 48h",
+      "creations": "6,4K posts",
+      "creations_en": "6.4K posts",
       "indie": true,
-      "genre": "Latin Indie Pop",
-      "insight": "Sonorités ensoleillées adoptées massivement en Espagne et au Portugal, signalant un crossover potentiel sur les marchés francophones.",
-      "insight_en": "Sun-drenched sounds heavily adopted across Spain and Portugal, signaling strong cross-market potential in French territories."
+      "genre": "Melodic Techno",
+      "insight": "Extrait instrumental partagé pour des visuels urbains sombres. fort engagement des communautés de producteurs électroniques.",
+      "insight_en": "Instrumental snippet trending over moody aesthetic visuals. Strong organic engagement from electronic producer circles."
     },
     {
       "id": "tr_6",
-      "title": "Digital Nostalgia",
-      "artist": "PixelHeart",
+      "title": "Mon Cœur Fait Grumph",
+      "artist": "TIF feat. Yamê",
       "region": "FR",
-      "platform": "Threads",
-      "hashtag": "#DigitalNostalgia",
-      "growth": "+175% / 24h",
-      "creations": "11,2K vidéos",
-      "creations_en": "11.2K videos",
-      "indie": true,
-      "genre": "Synthwave",
-      "insight": "Discussions croissantes et partages de boucles audio rétro sur Threads, démontrant l'engagement d'une communauté de niche active.",
-      "insight_en": "Growing discussions and retro audio loop shares on Threads, proving active engagement from an enthusiastic niche community."
-    },
-    {
-      "id": "tr_7",
-      "title": "Alpine Chill",
-      "artist": "Lars & The Peaks",
-      "region": "EU",
-      "platform": "YT Shorts",
-      "hashtag": "#AlpineChill",
-      "growth": "+230% / 24h",
-      "creations": "16,7K vidéos",
-      "creations_en": "16.7K videos",
-      "indie": true,
-      "genre": "Folk / Acoustic",
-      "insight": "Accompagne les contenus de sports d'hiver en Europe centrale, ouvrant des opportunités de licensing direct avec des marques outdoor.",
-      "insight_en": "Accompanying winter sports content across Central Europe, opening direct licensing opportunities with outdoor brands."
+      "platform": "TikTok",
+      "hashtag": "#rapfrancais",
+      "growth": "+280% / 24h",
+      "creations": "41,1K vidéos",
+      "creations_en": "41.1K videos",
+      "indie": false,
+      "genre": "Alternative Rap / Chaâbi",
+      "insight": "Performance live acoustique virale devenue gimmick de lip-sync. Augmentation directe des streams sur DSPs (+45% Spotify FR).",
+      "insight_en": "Stripped-back acoustic live clip turning into a top lip-sync format. Direct streaming conversion on DSPs (+45% Spotify France)."
     }
   ]
 }
