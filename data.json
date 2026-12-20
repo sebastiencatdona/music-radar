@@ -1,19 +1,19 @@
 {
-  "updated_at": "2026-12-19 06:00",
-  "radar_notes": "L'industrie musicale fait face à des mutations majeures fin 2026, entre la consolidation des majors, les contentieux liés à l'IA et la structuration des redevances mécaniques. La protection des droits d'auteur et la lutte contre la fraude au streaming restent les priorités absolues pour les éditeurs et labels.",
-  "radar_notes_en": "The music industry faces major shifts in late 2026, balancing major label consolidation, AI litigation, and mechanical royalty administration. Copyright protection and the crackdown on streaming fraud remain top priorities for publishers and labels.",
+  "updated_at": "2026-12-20 06:00",
+  "radar_notes": "L'industrie musicale fait face à des défis cruciaux de gouvernance avec la fraude aux écoutes et l'essor de l'intelligence artificielle, tout en s'interrogeant sur les rachats de catalogues et l'indépendance des artistes. Les éditeurs et labels doivent impérativement renforcer la transparence des données et la protection des droits d'auteur face à ces mutations de marché.",
+  "radar_notes_en": "The music industry faces critical governance challenges regarding streaming fraud and the rise of AI, while navigating major label buyouts and artist independence. Publishers and labels must urgently strengthen data transparency and copyright protection amidst these shifting market dynamics.",
   "podcasts": [
     {
       "podcast": "The MBW Podcast",
       "episode": "Gut vs Data: What Lucian Grainge Told MBW (Plus: Will Warner or Universal Go Private?)",
       "lang": "EN",
       "key_takeaways": [
-        "Lucian Grainge exhorte les équipes A&R à continuer de faire confiance à leur instinct artistique face aux données.",
-        "Les mouvements potentiels de privatisation chez Universal et Warner témoignent d'une réévaluation de la valeur de la musique sur les marchés."
+        "Lucian Grainge exhorte les équipes A&R à maintenir leur instinct artistique face à la domination de la donnée et de l'IA.",
+        "Les mouvements de privatisation potentiels des majors et le rachat de Reservoir redéfinissent la valorisation financière de la musique."
       ],
       "key_takeaways_en": [
-        "Lucian Grainge urges A&R teams to continue backing artists on gut instinct alongside data.",
-        "Potential private buyouts at Universal and Warner highlight how the markets are revaluing music assets."
+        "Lucian Grainge urges A&R teams to rely on gut instinct despite the growing dominance of data and AI.",
+        "Potential major label going-private transactions and Reservoir's buyout are redefining how financial markets value music assets."
       ]
     },
     {
@@ -21,12 +21,12 @@
       "episode": "How Dawn Richard Navigates Her Career as a DIY Artist",
       "lang": "EN",
       "key_takeaways": [
-        "Dawn Richard détaille l'importance de maîtriser ses parts d'édition et ses pourcentages de collaboration en indépendant.",
-        "Rappel crucial sur la nécessité pour les auteurs-compositeurs de réclamer leurs redevances mécaniques auprès de The MLC avant les distributions de parts de marché 2027."
+        "Dawn Richard partage son expérience de gestion indépendante et l'importance cruciale de maîtriser ses splits de co-écriture.",
+        "Rappel des échéances majeures de The MLC concernant les répartitions de parts de marché des redevances non réclamées en avril 2027."
       ],
       "key_takeaways_en": [
-        "Dawn Richard breaks down the importance of controlling publishing splits and collaboration percentages as an indie artist.",
-        "Crucial reminder for songwriters to search and claim mechanical royalties with The MLC ahead of 2027 market share distributions."
+        "Dawn Richard shares her independent career journey and the critical importance of mastering co-writing splits.",
+        "A reminder from The MLC regarding upcoming market share distributions of unclaimed royalties in April 2027."
       ]
     },
     {
@@ -34,12 +34,12 @@
       "episode": "Ep. 276: Riley Green Plays Unheard Demos and Tells the Stories Behind Every Song",
       "lang": "EN",
       "key_takeaways": [
-        "Riley Green partage son processus d'écriture forgé dans les bars de country traditionnelle avant le succès.",
-        "Analyse de l'impact des paroles et de la connexion directe avec le public pour valider un futur hit."
+        "Immersion dans le processus de songwriting country de Riley Green et l'art de captiver un public de bar récalcitrant.",
+        "Analyse de la construction des tubes organiques et de la collaboration au sein de la communauté des auteurs à Nashville."
       ],
       "key_takeaways_en": [
-        "Riley Green shares his songwriting process forged in traditional country bars before mainstream success.",
-        "Analysis of lyrical impact and direct audience connection in validating a future hit."
+        "An immersion into Riley Green's country songwriting process and the art of winning over tough live audiences.",
+        "An analysis of building organic hits and collaboration dynamics within the Nashville songwriter community."
       ]
     },
     {
@@ -47,12 +47,12 @@
       "episode": "Fake Streams: Music’s Billion-Dollar Problem That’s Hard to Fix",
       "lang": "EN",
       "key_takeaways": [
-        "La fraude au streaming dopée à l'IA menace la juste répartition des redevances pour les artistes authentiques.",
-        "Les plateformes, distributeurs et labels doivent aligner leurs incitations pour endiguer ce fléau économique."
+        "La fraude aux écoutes amplifiée par l'IA menace la juste rémunération des artistes et fragilise l'écosystème du streaming.",
+        "Les plateformes, distributeurs et labels peinent à aligner leurs incitations pour éradiquer définitivement les faux streams."
       ],
       "key_takeaways_en": [
-        "AI-scaled streaming fraud threatens fair royalty distribution for authentic artists.",
-        "Platforms, distributors, and labels must align their incentives to curb this economic threat."
+        "AI-scaled streaming fraud threatens fair artist compensation and destabilizes the streaming ecosystem.",
+        "Platforms, distributors, and labels struggle to align their incentives to effectively eradicate fake streams."
       ]
     },
     {
@@ -60,12 +60,12 @@
       "episode": "Comment faire entendre la musique en bande dessinée ? On en discute avec des auteurs de BD.",
       "lang": "FR",
       "key_takeaways": [
-        "Exploration des passerelles créatives entre la bande dessinée et l'histoire des musiques à travers des récits graphiques.",
-        "La transposition de la musique sur scène via des concerts dessinés et des formats hybrides."
+        "Exploration des passerelles créatives entre la bande dessinée, le roman graphique et l'histoire des musiques.",
+        "Le passage des œuvres sur scène à travers des concerts dessinés et des propositions pluridisciplinaires."
       ],
       "key_takeaways_en": [
-        "Exploring creative bridges between comic books and music history through graphic storytelling.",
-        "Transposing music to the stage through live-drawing concerts and hybrid formats."
+        "Exploring creative bridges between comic books, graphic novels, and music history.",
+        "Translating printed stories onto the live stage through live-drawing concerts and multidisciplinary formats."
       ]
     }
   ],
@@ -76,89 +76,89 @@
       "artist": "Dawn Richard",
       "region": "FR",
       "platform": "TikTok",
-      "hashtag": "#DawnRichard",
+      "hashtag": "#dawnrichard",
       "growth": "+180% / 24h",
       "creations": "8,4K vidéos",
       "creations_en": "8.4K videos",
       "indie": true,
-      "genre": "Alternative R&B / New Orleans Brass",
-      "insight": "Forte résonance autour de la démarche DIY de Dawn Richard et de son indépendance éditoriale, servant de cas d'école pour les artistes indépendants.",
-      "insight_en": "Strong engagement around Dawn Richard's DIY approach and publishing independence, serving as a masterclass for independent artists."
+      "genre": "Alternative R&B / Electronic",
+      "insight": "Forte résonance autour de la sortie indépendante de Dawn Richard, offrant un cas d'école parfait en matière de gestion des droits et de publishing direct.",
+      "insight_en": "Strong engagement around Dawn Richard's independent release, serving as a masterclass in direct rights management and publishing independence."
     },
     {
       "id": "tr_2",
-      "title": "Jesus Saves",
+      "title": "Jesus Saves (Acoustic Demo)",
       "artist": "Riley Green",
       "region": "EU",
       "platform": "IG Reels",
-      "hashtag": "#CountryMusic",
+      "hashtag": "#countrymusic",
       "growth": "+210% / 24h",
       "creations": "12,1K vidéos",
       "creations_en": "12.1K videos",
       "indie": false,
       "genre": "Country",
-      "insight": "L'engouement autour des work-tapes et des histoires de composition stimule le catalogue Nashville sur les réseaux sociaux.",
-      "insight_en": "The buzz around work-tapes and songwriting stories is driving strong catalog engagement in Europe for Nashville writers."
+      "insight": "L'exploitation des work tapes et des histoires de co-écriture stimule l'engagement des fans sur Instagram, validant l'intérêt des éditeurs pour le songwriting brut.",
+      "insight_en": "Sharing work tapes and co-writing stories drives high Instagram engagement, proving the publishing value of raw, acoustic storytelling."
     },
     {
       "id": "tr_3",
-      "title": "AI Streaming Fraud Debate",
-      "artist": "Industry Discussion",
-      "region": "FR",
+      "title": "AI Stream Fraud Awareness",
+      "artist": "Tati Cirisano / Trapital",
+      "region": "EU",
       "platform": "Threads",
-      "hashtag": "#MusicBusiness",
-      "growth": "+320% / 24h",
-      "creations": "4,5K posts",
-      "creations_en": "4.5K posts",
+      "hashtag": "#musicbusiness",
+      "growth": "+350% / 24h",
+      "creations": "5,6K posts",
+      "creations_en": "5.6K posts",
       "indie": true,
-      "genre": "Industry Commentary",
-      "insight": "Débats intenses sur les solutions d'authentification et les audits indépendants pour protéger les flux de redevances des artistes légitimes.",
-      "insight_en": "Intense discussions on authentication solutions and independent audits to safeguard royalty streams for legitimate artists."
+      "genre": "Industry Talk",
+      "insight": "Débats intenses sur Threads concernant l'impact des fermes de streams et des bots IA sur la répartition des royalties des artistes indépendants.",
+      "insight_en": "Intense debates on Threads regarding the impact of stream farms and AI bots on independent artist royalty distributions."
     },
     {
       "id": "tr_4",
-      "title": "Soli Deo Gloria (Bande Dessinée Musicale)",
-      "artist": "Édouard Cour & Salman",
+      "title": "Soli Deo Gloria (BD & Musique)",
+      "artist": "Édouard Cour & Zeina Abirached",
       "region": "FR",
-      "platform": "IG Reels",
-      "hashtag": "#ConcertDessine",
+      "platform": "YT Shorts",
+      "hashtag": "#bandedessinee",
       "growth": "+150% / 24h",
       "creations": "3,2K vidéos",
       "creations_en": "3.2K videos",
       "indie": true,
-      "genre": "Graphic Novel / Classical",
-      "insight": "Excellente synergie entre édition littéraire et spectacle vivant, ouvrant des opportunités de synchronisation croisées.",
-      "insight_en": "Great synergy between literary publishing and live performance, opening up cross-sync opportunities."
+      "genre": "Soundtrack / Graphic Novel",
+      "insight": "La tendance des concerts dessinés et des ponts entre la BD et la musique classique ou alternative séduit un public culturel exigeant.",
+      "insight_en": "The trend of live-drawing concerts and bridges between graphic novels and music appeals to a culturally engaged audience."
     },
     {
       "id": "tr_5",
-      "title": "Suno & UMG AI Debate",
-      "artist": "Sir Lucian Grainge / MBW",
+      "title": "The MLC Unclaimed Royalties Push",
+      "artist": "The MLC / Ari Herstand",
       "region": "EU",
       "platform": "Threads",
-      "hashtag": "#MusicTech",
-      "growth": "+250% / 24h",
-      "creations": "6,9K posts",
-      "creations_en": "6.9K posts",
-      "indie": false,
-      "genre": "Tech / Business",
-      "insight": "Les déclarations fortes de UMG sur l'IA générative et la valeur de l'instinct humain en A&R dominent les discussions professionnelles.",
-      "insight_en": "Strong statements from UMG regarding generative AI and the value of human A&R instinct are dominating industry discussions."
+      "hashtag": "#songwriter",
+      "growth": "+290% / 24h",
+      "creations": "9,8K posts",
+      "creations_en": "9.8K posts",
+      "indie": true,
+      "genre": "Music Publishing",
+      "insight": "Forte mobilisation des auteurs-compositeurs pour réclamer leurs redevances mécaniques avant les prochaines attributions d'avril 2027.",
+      "insight_en": "Strong songwriter mobilization to claim mechanical royalties ahead of the upcoming April 2027 distribution milestones."
     },
     {
       "id": "tr_6",
-      "title": "MLC Unclaimed Royalties Push",
-      "artist": "The MLC & Creators",
+      "title": "Capitol Studios Live Sessions",
+      "artist": "Universal Music Group",
       "region": "EU",
-      "platform": "TikTok",
-      "hashtag": "#Songwriters",
-      "growth": "+195% / 24h",
-      "creations": "5,1K vidéos",
-      "creations_en": "5.1K videos",
-      "indie": true,
-      "genre": "Music Education",
-      "insight": "Mobilisation massive des créateurs pour vérifier et réclamer leurs redevances mécaniques en prévision de la redistribution d'avril 2027.",
-      "insight_en": "Massive creator push to search and claim mechanical royalties ahead of the upcoming April 2027 distribution."
+      "platform": "IG Reels",
+      "hashtag": "#musicindustry",
+      "growth": "+220% / 24h",
+      "creations": "11,5K vidéos",
+      "creations_en": "11.5K videos",
+      "indie": false,
+      "genre": "Corporate / Live",
+      "insight": "Les prises de position de Lucian Grainge sur la primauté de l'A&R humain face aux algorithmes alimentent les discussions stratégiques des majors.",
+      "insight_en": "Lucian Grainge's stances on prioritizing human A&R over algorithms are fueling strategic discussions across major labels."
     }
   ]
 }
