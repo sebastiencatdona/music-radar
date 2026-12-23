@@ -1,19 +1,19 @@
 {
-  "updated_at": "2026-12-22 06:00",
-  "radar_notes": "L'industrie musicale fait face à des défis cruciaux de gouvernance avec la fraude aux écoutes et l'essor de l'IA, tandis que les acteurs majeurs s'interrogent sur leur indépendance financière et boursière. En parallèle, les artistes développent des stratégies d'indépendance de plus en plus sophistiquées, de la gestion des droits mécaniques aux formats hybrides comme la bande dessinée musicale.",
-  "radar_notes_en": "The music industry faces critical governance challenges regarding streaming fraud and AI, while major players evaluate going private. Simultaneously, artists are deploying sophisticated independence strategies, from mechanical rights management to hybrid storytelling formats like music-themed graphic novels.",
+  "updated_at": "2026-12-23 06:00",
+  "radar_notes": "Le marché musical s'interroge sur l'équilibre entre l'intuition artistique humaine et l'explosion des données, tandis que la fraude au streaming et la valorisation financière des catalogues restent au cœur des préoccupations. Les créateurs indépendants continuent d'optimiser leur gestion des droits et l'exploitation directe de leurs communautés.",
+  "radar_notes_en": "The music industry is heavily weighing human A&R gut instinct against data proliferation, while streaming fraud and catalog valuations remain top operational priorities. Independent creators continue to optimize rights management and direct community engagement strategies.",
   "podcasts": [
     {
       "podcast": "The MBW Podcast",
       "episode": "Gut vs Data: What Lucian Grainge Told MBW (Plus: Will Warner or Universal Go Private?)",
       "lang": "EN",
       "key_takeaways": [
-        "Lucian Grainge exhorte les équipes A&R à maintenir leur confiance dans l'instinct artistique face aux données.",
-        "Les mouvements de capitalisation, comme le rachat de Reservoir ou les spéculations sur Warner et Universal, redéfinissent la valeur des catalogues."
+        "Lucian Grainge insiste pour que les équipes A&R continuent de faire confiance à leur instinct face à l'IA.",
+        "Réflexion sur la privatisation potentielle des majors à l'instar de Reservoir."
       ],
       "key_takeaways_en": [
-        "Lucian Grainge urges A&R teams to maintain faith in gut instinct alongside data.",
-        "Capital shifts, such as Reservoir going private and speculation around Warner or Universal, are redefining catalogue valuations."
+        "Lucian Grainge urges A&R teams to maintain gut-level conviction in artists despite AI growth.",
+        "Market analysis explores whether major labels like Warner or Universal might follow Reservoir in going private."
       ]
     },
     {
@@ -21,12 +21,12 @@
       "episode": "How Dawn Richard Navigates Her Career as a DIY Artist",
       "lang": "EN",
       "key_takeaways": [
-        "Dawn Richard partage son expérience de l'indépendance et l'importance cruciale de maîtriser ses négociations de splits.",
-        "Rappel essentiel sur le rôle du MLC (Mechanical Licensing Collective) et la distribution imminente des redevances non réclamées."
+        "Dawn Richard partage son expérience de gestion indépendante et la répartition des parts (splits).",
+        "Rappel crucial sur l'importance de réclamer ses redevances mécaniques auprès de The MLC avant les distributions d'avril 2027."
       ],
       "key_takeaways_en": [
-        "Dawn Richard shares her DIY journey and the critical importance of mastering split negotiations.",
-        "An essential reminder about the role of The MLC (Mechanical Licensing Collective) and upcoming distributions of unclaimed royalties."
+        "Dawn Richard shares insights on handling publishing splits and maintaining control as a DIY artist.",
+        "Crucial breakdown of mechanical royalties and claiming unclaimed shares via The MLC ahead of 2027 distributions."
       ]
     },
     {
@@ -34,12 +34,12 @@
       "episode": "Ep. 276: Riley Green Plays Unheard Demos and Tells the Stories Behind Every Song",
       "lang": "EN",
       "key_takeaways": [
-        "Immersion dans le processus de songwriting country, de la scène de bar aux secrets d'écriture de tubes organiques.",
-        "L'importance du travail des éditeurs et de la NMPA pour défendre les droits des auteurs-compositeurs."
+        "Immersion dans le processus de songwriting country à travers des work tapes originales.",
+        "L'importance de la connexion directe avec le public en live pour identifier un futur hit."
       ],
       "key_takeaways_en": [
-        "An immersion into country songwriting, from gritty bar stages to the mechanics of writing organic hits.",
-        "The vital role of publishers and the NMPA in advocating for songwriters' rights."
+        "Deep dive into the country songwriting craft using original work tapes and rough drafts.",
+        "The value of real-world live validation in crafting authentic, lasting hits."
       ]
     },
     {
@@ -47,12 +47,12 @@
       "episode": "Fake Streams: Music’s Billion-Dollar Problem That’s Hard to Fix",
       "lang": "EN",
       "key_takeaways": [
-        "La fraude au streaming dopée par l'IA menace la rémunération des artistes légitimes et met en lumière les contradictions des plateformes et distributeurs.",
-        "La nécessité d'audits indépendants et de contrôles d'identité pour assainir l'écosystème numérique."
+        "Analyse des fraudes au streaming à grande échelle et du rôle de l'IA dans leur automatisation.",
+        "Les divergences d'intérêts entre plateformes, distributeurs et labels pour éradiquer le problème."
       ],
       "key_takeaways_en": [
-        "AI-scaled streaming fraud threatens authentic artists' revenues, exposing misaligned incentives across platforms and distributors.",
-        "The growing need for independent audits and identity verification to clean up the digital ecosystem."
+        "Breakdown of large-scale streaming manipulation schemes and how AI accelerates fraudulent volume.",
+        "Evaluation of competing incentives between DSPs, distributors, and labels in fixing the fraud crisis."
       ]
     },
     {
@@ -60,105 +60,105 @@
       "episode": "Comment faire entendre la musique en bande dessinée ? On en discute avec des auteurs de BD.",
       "lang": "FR",
       "key_takeaways": [
-        "Exploration créative des liens entre narration graphique, onomatopées et histoire des musiques.",
-        "La transdisciplinarité comme nouveau levier d'extension artistique et de performance live pour la musique."
+        "Exploration des passerelles créatives entre la bande dessinée et l'histoire des musiques.",
+        "La transmutation du son en image à travers le graphisme, les onomatopées et les concerts dessinés."
       ],
       "key_takeaways_en": [
-        "Creative exploration of the bridges between graphic storytelling, sound representation, and music history.",
-        "Transdisciplinarity as a fresh lever for artistic expansion and live performance in music."
+        "Exploring creative bridges between graphic novels and music history.",
+        "Translating sound into visual formats through illustration, onomatopoeia, and live concert-drawings."
       ]
     }
   ],
   "trends": [
     {
       "id": "tr_1",
-      "title": "Creole Culture (Interludes)",
+      "title": "Creole Culture Vibes",
       "artist": "Dawn Richard",
       "region": "FR",
       "platform": "TikTok",
       "hashtag": "#dawnrichard",
       "growth": "+180% / 24h",
-      "creations": "4,5K vidéos",
-      "creations_en": "4.5K videos",
+      "creations": "4,2K vidéos",
+      "creations_en": "4.2K videos",
       "indie": true,
-      "genre": "R&B / Experimental",
-      "insight": "L'actualité de Dawn Richard et son positionnement DIY stimulent la découverte de ses interludes et de son univers visuel sur TikTok.",
-      "insight_en": "Dawn Richard's media cycle and DIY positioning are driving organic discovery of her interludes and visual universe on TikTok."
+      "genre": "Alternative R&B / New Orleans Soul",
+      "insight": "L'actualité autour de l'album indépendant de Dawn Richard stimule la création de contenus axés sur la culture de La Nouvelle-Orléans. Une opportunité d'analyser la structuration des splits et l'édition indépendante.",
+      "insight_en": "Media buzz surrounding Dawn Richard's independent album is driving content centered on New Orleans heritage. A great case study for evaluating indie publishing and collaborative split transparency."
     },
     {
       "id": "tr_2",
-      "title": "Jesus Saves (Work Tape)",
+      "title": "Jesus Saves (Acoustic)",
       "artist": "Riley Green",
       "region": "EU",
       "platform": "IG Reels",
-      "hashtag": "#countrysongwriter",
+      "hashtag": "#countrymusic",
       "growth": "+210% / 24h",
-      "creations": "8,2K vidéos",
-      "creations_en": "8.2K videos",
+      "creations": "8,5K vidéos",
+      "creations_en": "8.5K videos",
       "indie": false,
       "genre": "Country",
-      "insight": "La mise en avant de démos brutes et de 'storytelling' d'écriture résonne fortement auprès des créateurs de contenu en Europe de l'Ouest.",
-      "insight_en": "The spotlight on raw demos and writing storytelling resonates strongly with content creators across Western Europe."
+      "insight": "La diffusion des work tapes originales en podcast amplifie l'intérêt pour les versions acoustiques et brutes sur Instagram Reels, favorisant le storytelling de songwriter.",
+      "insight_en": "Podcast discussions highlighting original work tapes are driving strong traction for raw acoustic versions on IG Reels, boosting authentic songwriter storytelling."
     },
     {
       "id": "tr_3",
-      "title": "Piano Oriental (Live Soundtrack)",
-      "artist": "Zeina Abirached & Édouard Cour",
+      "title": "Live Music Discovery",
+      "artist": "Diverse Indie Acts",
       "region": "FR",
-      "platform": "YT Shorts",
-      "hashtag": "#bandedessinee",
-      "growth": "+150% / 24h",
-      "creations": "2,1K vidéos",
-      "creations_en": "2.1K videos",
+      "platform": "TikTok",
+      "hashtag": "#bandsintown",
+      "growth": "+140% / 24h",
+      "creations": "6,1K vidéos",
+      "creations_en": "6.1K videos",
       "indie": true,
-      "genre": "Neo-Classical / Spoken Word",
-      "insight": "Les performances de concerts dessinés créent une passerelle inattendue et engageante pour les musiques instrumentales et narratives.",
-      "insight_en": "Drawn-concert performances are creating an unexpected and engaging bridge for instrumental and narrative music."
+      "genre": "Indie Pop",
+      "insight": "Les outils de découverte live et de billetterie intégrée continuent de stimuler la visibilité des artistes émergents cherchant à pérenniser leur audience en dehors des playlists algorithmiques.",
+      "insight_en": "Live discovery and integrated ticketing tools are boosting visibility for emerging artists seeking sustainable audiences outside pure algorithmic playlisting."
     },
     {
       "id": "tr_4",
-      "title": "Flow & Fraud Insights",
-      "artist": "Chartmetric & Trapital",
+      "title": "AI & Data Debate",
+      "artist": "Industry Discussion",
       "region": "EU",
       "platform": "Threads",
       "hashtag": "#musicbiz",
       "growth": "+320% / 24h",
-      "creations": "5,4K posts",
-      "creations_en": "5.4K posts",
+      "creations": "3,4K posts",
+      "creations_en": "3.4K posts",
       "indie": true,
       "genre": "Industry Talk",
-      "insight": "Fortes discussions sur les outils d'IA prédictifs et la lutte contre la fraude aux streams parmi les professionnels sur Threads.",
-      "insight_en": "Heavy discussions among professionals on Threads surrounding predictive AI tools and anti-fraud streaming measures."
+      "insight": "Les déclarations des majors sur l'arbitrage entre l'intelligence artificielle, les données quantitatives et l'instinct A&R déclenchent de vives discussions professionnelles sur Threads.",
+      "insight_en": "Major label statements regarding the balance between AI data analytics and human A&R intuition are sparking intense industry debates on Threads."
     },
     {
       "id": "tr_5",
-      "title": "Don't Mind If I Do",
-      "artist": "Riley Green & Ella Langley",
-      "region": "EU",
-      "platform": "TikTok",
-      "hashtag": "#ellalangley",
-      "growth": "+240% / 24h",
-      "creations": "19,8K vidéos",
-      "creations_en": "19.8K videos",
-      "indie": false,
-      "genre": "Country Pop",
-      "insight": "Le succès des duos spontanés en studio inspire de nombreux covers et formats 'behind the mic' sur la plateforme.",
-      "insight_en": "The success of spontaneous studio duets is inspiring numerous covers and 'behind the mic' formats on the platform."
+      "title": "Graphic Novel Soundtracks",
+      "artist": "Zeina Abirached & Édouard Cour",
+      "region": "FR",
+      "platform": "YT Shorts",
+      "hashtag": "#bdmusique",
+      "growth": "+95% / 24h",
+      "creations": "1,9K vidéos",
+      "creations_en": "1.9K videos",
+      "indie": true,
+      "genre": "Spoken Word / Classical Crossover",
+      "insight": "Le pont culturel entre la bande dessinée et les univers sonores (piano, concert dessiné) trouve un écho qualitatif sur YouTube Shorts auprès des passionnés de contre-cultures.",
+      "insight_en": "The cultural crossover between graphic novels and sonic environments (piano, live drawing concerts) is finding niche appreciation on YouTube Shorts."
     },
     {
       "id": "tr_6",
-      "title": "MLC Claims Awareness",
-      "artist": "The MLC & Independent Creators",
-      "region": "FR",
+      "title": "Fraud & Royalty Protection",
+      "artist": "MIDiA / Trapital Analysis",
+      "region": "EU",
       "platform": "Threads",
-      "hashtag": "#publishing",
-      "growth": "+400% / 24h",
-      "creations": "3,2K posts",
-      "creations_en": "3.2K posts",
+      "hashtag": "#streamingfraud",
+      "growth": "+250% / 24h",
+      "creations": "5,0K posts",
+      "creations_en": "5.0K posts",
       "indie": true,
-      "genre": "Music Publishing",
-      "insight": "Mobilisation massive de la communauté publishing autour des réclamations de redevances mécaniques avant avril 2027.",
-      "insight_en": "Massive mobilization within the publishing community around mechanical royalty claims ahead of April 2027."
+      "genre": "Music Business",
+      "insight": "Les dé bats autour de la fraude au streaming et de l'impact des systèmes de détection sur les artistes indépendants mobilisent la communauté publishing et juridique.",
+      "insight_en": "Discussions surrounding streaming manipulation and the impact of detection crackdowns on independent artists are actively mobilizing the publishing and legal community."
     }
   ]
 }
