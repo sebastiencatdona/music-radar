@@ -1,45 +1,32 @@
 {
-  "updated_at": "2026-12-23 06:00",
-  "radar_notes": "Le marché musical s'interroge sur l'équilibre entre l'intuition artistique humaine et l'explosion des données, tandis que la fraude au streaming et la valorisation financière des catalogues restent au cœur des préoccupations. Les créateurs indépendants continuent d'optimiser leur gestion des droits et l'exploitation directe de leurs communautés.",
-  "radar_notes_en": "The music industry is heavily weighing human A&R gut instinct against data proliferation, while streaming fraud and catalog valuations remain top operational priorities. Independent creators continue to optimize rights management and direct community engagement strategies.",
+  "updated_at": "2026-12-24 06:00",
+  "radar_notes": "L'industrie musicale fait face à des mutations structurelles majeures en fin d'année 2026, entre l'essor de la régulation de la fraude au streaming et la valorisation croissante des catalogues de films et de séries. Les équipes A&R et d'édition doivent conjuguer instinct artistique et protection renforcée des flux de redevances face aux défis de l'IA.",
+  "radar_notes_en": "The music industry faces major structural shifts at the end of 2026, balancing the rise of streaming fraud regulation and the growing value of film and television sync catalogues. A&R and publishing teams must combine artistic gut instinct with robust protection of royalty streams against AI challenges.",
   "podcasts": [
     {
       "podcast": "The MBW Podcast",
       "episode": "Gut vs Data: What Lucian Grainge Told MBW (Plus: Will Warner or Universal Go Private?)",
       "lang": "EN",
       "key_takeaways": [
-        "Lucian Grainge insiste pour que les équipes A&R continuent de faire confiance à leur instinct face à l'IA.",
-        "Réflexion sur la privatisation potentielle des majors à l'instar de Reservoir."
+        "Lucian Grainge exhorte les équipes A&R à maintenir leur confiance dans l'instinct artistique face aux données et à l'IA.",
+        "La tendance des acquisitions et des rachats d'entreprises pour passer dans le privé redéfinit la valorisation financière du secteur musical."
       ],
       "key_takeaways_en": [
-        "Lucian Grainge urges A&R teams to maintain gut-level conviction in artists despite AI growth.",
-        "Market analysis explores whether major labels like Warner or Universal might follow Reservoir in going private."
+        "Lucian Grainge urges A&R teams to keep backing artists on gut instinct over pure data and AI metrics.",
+        "The trend of companies going private is reshaping the financial valuation and market landscape of the music business."
       ]
     },
     {
       "podcast": "The New Music Business",
-      "episode": "How Dawn Richard Navigates Her Career as a DIY Artist",
+      "episode": "How To Become a Music Supervisor for Movies",
       "lang": "EN",
       "key_takeaways": [
-        "Dawn Richard partage son expérience de gestion indépendante et la répartition des parts (splits).",
-        "Rappel crucial sur l'importance de réclamer ses redevances mécaniques auprès de The MLC avant les distributions d'avril 2027."
+        "Julia Michels détaille la construction de bandes originales orientées autour de têtes d'affiche féminines comme Lady Gaga pour Le Diable s'habille en Prada 2.",
+        "Analyse approfondie de la gestion des budgets de synchronisation, des performances live à l'écran et de la propriété des chansons originales pour le cinéma."
       ],
       "key_takeaways_en": [
-        "Dawn Richard shares insights on handling publishing splits and maintaining control as a DIY artist.",
-        "Crucial breakdown of mechanical royalties and claiming unclaimed shares via The MLC ahead of 2027 distributions."
-      ]
-    },
-    {
-      "podcast": "And The Writer Is...",
-      "episode": "Ep. 276: Riley Green Plays Unheard Demos and Tells the Stories Behind Every Song",
-      "lang": "EN",
-      "key_takeaways": [
-        "Immersion dans le processus de songwriting country à travers des work tapes originales.",
-        "L'importance de la connexion directe avec le public en live pour identifier un futur hit."
-      ],
-      "key_takeaways_en": [
-        "Deep dive into the country songwriting craft using original work tapes and rough drafts.",
-        "The value of real-world live validation in crafting authentic, lasting hits."
+        "Julia Michels details building female-fronted soundtracks around headliners like Lady Gaga for The Devil Wears Prada 2.",
+        "Deep dive into managing sync budgets, on-screen live performances, and the ownership of custom songs written for films."
       ]
     },
     {
@@ -47,12 +34,12 @@
       "episode": "Fake Streams: Music’s Billion-Dollar Problem That’s Hard to Fix",
       "lang": "EN",
       "key_takeaways": [
-        "Analyse des fraudes au streaming à grande échelle et du rôle de l'IA dans leur automatisation.",
-        "Les divergences d'intérêts entre plateformes, distributeurs et labels pour éradiquer le problème."
+        "La fraude au streaming continue de détourner des redevances massives aux dépens des artistes légitimes, amplifiée par l'automatisation de l'IA.",
+        "Les plateformes, les distributeurs et les labels font face à des incitations divergentes qui compliquent la mise en place de contrôles d'identité stricts."
       ],
       "key_takeaways_en": [
-        "Breakdown of large-scale streaming manipulation schemes and how AI accelerates fraudulent volume.",
-        "Evaluation of competing incentives between DSPs, distributors, and labels in fixing the fraud crisis."
+        "Streaming fraud continues to divert massive royalties away from legitimate artists, further scaled by AI automation.",
+        "Platforms, distributors, and labels face competing incentives that complicate the implementation of strict identity checks."
       ]
     },
     {
@@ -60,105 +47,120 @@
       "episode": "Comment faire entendre la musique en bande dessinée ? On en discute avec des auteurs de BD.",
       "lang": "FR",
       "key_takeaways": [
-        "Exploration des passerelles créatives entre la bande dessinée et l'histoire des musiques.",
-        "La transmutation du son en image à travers le graphisme, les onomatopées et les concerts dessinés."
+        "Exploration des passerelles créatives entre la bande dessinée, le roman graphique et la musique à travers l'histoire et les onomatopées.",
+        "Le passage des livres à la scène via des concerts dessinés et des projections offre de nouveaux débouchés narratifs et artistiques."
       ],
       "key_takeaways_en": [
-        "Exploring creative bridges between graphic novels and music history.",
-        "Translating sound into visual formats through illustration, onomatopoeia, and live concert-drawings."
+        "Exploring creative bridges between comic books, graphic novels, and music through storytelling and visual onomatopoeia.",
+        "Transitioning from books to the stage through live-drawing concerts offers innovative narrative and artistic avenues."
       ]
     }
   ],
   "trends": [
     {
       "id": "tr_1",
-      "title": "Creole Culture Vibes",
-      "artist": "Dawn Richard",
+      "title": "Runway",
+      "artist": "Lady Gaga",
       "region": "FR",
       "platform": "TikTok",
-      "hashtag": "#dawnrichard",
-      "growth": "+180% / 24h",
-      "creations": "4,2K vidéos",
-      "creations_en": "4.2K videos",
-      "indie": true,
-      "genre": "Alternative R&B / New Orleans Soul",
-      "insight": "L'actualité autour de l'album indépendant de Dawn Richard stimule la création de contenus axés sur la culture de La Nouvelle-Orléans. Une opportunité d'analyser la structuration des splits et l'édition indépendante.",
-      "insight_en": "Media buzz surrounding Dawn Richard's independent album is driving content centered on New Orleans heritage. A great case study for evaluating indie publishing and collaborative split transparency."
+      "hashtag": "#TheDevilWearsPrada2",
+      "growth": "+340% / 24h",
+      "creations": "45,2K vidéos",
+      "creations_en": "45.2K videos",
+      "indie": false,
+      "genre": "Pop / Soundtrack",
+      "insight": "Porté par l'actualité de la bande originale du film, le titre s'impose comme le nouveau morceau incontournable pour les vidéos lifestyle et mode sur TikTok.",
+      "insight_en": "Driven by the movie's soundtrack buzz, the track is establishing itself as the go-to anthem for lifestyle and fashion videos on TikTok."
     },
     {
       "id": "tr_2",
-      "title": "Jesus Saves (Acoustic)",
-      "artist": "Riley Green",
-      "region": "EU",
+      "title": "Chanson Rebelle Live",
+      "artist": "Collectif Indé",
+      "region": "FR",
       "platform": "IG Reels",
-      "hashtag": "#countrymusic",
-      "growth": "+210% / 24h",
-      "creations": "8,5K vidéos",
-      "creations_en": "8.5K videos",
-      "indie": false,
-      "genre": "Country",
-      "insight": "La diffusion des work tapes originales en podcast amplifie l'intérêt pour les versions acoustiques et brutes sur Instagram Reels, favorisant le storytelling de songwriter.",
-      "insight_en": "Podcast discussions highlighting original work tapes are driving strong traction for raw acoustic versions on IG Reels, boosting authentic songwriter storytelling."
+      "hashtag": "#ConcertDessine",
+      "growth": "+180% / 24h",
+      "creations": "12,1K vidéos",
+      "creations_en": "12.1K videos",
+      "indie": true,
+      "genre": "Chanson / Alternative",
+      "insight": "Synergie originale entre illustration et performance musicale live, captant l'intérêt d'un public friand de formats artistiques hybrides.",
+      "insight_en": "Original synergy between illustration and live musical performance, capturing the interest of audiences eager for hybrid artistic formats."
     },
     {
       "id": "tr_3",
-      "title": "Live Music Discovery",
-      "artist": "Diverse Indie Acts",
-      "region": "FR",
-      "platform": "TikTok",
-      "hashtag": "#bandsintown",
-      "growth": "+140% / 24h",
-      "creations": "6,1K vidéos",
-      "creations_en": "6.1K videos",
+      "title": "AI Stream Shield",
+      "artist": "Tech & Music Watch",
+      "region": "EU",
+      "platform": "Threads",
+      "hashtag": "#MusicBusiness",
+      "growth": "+210% / 24h",
+      "creations": "8,5K posts",
+      "creations_en": "8.5K posts",
       "indie": true,
-      "genre": "Indie Pop",
-      "insight": "Les outils de découverte live et de billetterie intégrée continuent de stimuler la visibilité des artistes émergents cherchant à pérenniser leur audience en dehors des playlists algorithmiques.",
-      "insight_en": "Live discovery and integrated ticketing tools are boosting visibility for emerging artists seeking sustainable audiences outside pure algorithmic playlisting."
+      "genre": "Industry Talk",
+      "insight": "Vives discussions professionnelles autour de l'intégrité des plateformes de streaming et de la nécessité d'audits indépendants pour protéger les créateurs indépendants.",
+      "insight_en": "Lively professional debates around streaming platform integrity and the need for independent audits to protect independent creators."
     },
     {
       "id": "tr_4",
-      "title": "AI & Data Debate",
-      "artist": "Industry Discussion",
+      "title": "Capitols Session",
+      "artist": "Legacy Artists",
       "region": "EU",
-      "platform": "Threads",
-      "hashtag": "#musicbiz",
-      "growth": "+320% / 24h",
-      "creations": "3,4K posts",
-      "creations_en": "3.4K posts",
-      "indie": true,
-      "genre": "Industry Talk",
-      "insight": "Les déclarations des majors sur l'arbitrage entre l'intelligence artificielle, les données quantitatives et l'instinct A&R déclenchent de vives discussions professionnelles sur Threads.",
-      "insight_en": "Major label statements regarding the balance between AI data analytics and human A&R intuition are sparking intense industry debates on Threads."
+      "platform": "YT Shorts",
+      "hashtag": "#MusicIndustry",
+      "growth": "+150% / 24h",
+      "creations": "19,4K vidéos",
+      "creations_en": "19.4K videos",
+      "indie": false,
+      "genre": "Pop / Interviews",
+      "insight": "Les extraits de débats sur l'avenir de l'édition musicale et la préservation de l'A&R traditionnel génèrent un fort engagement de la communauté professionnelle.",
+      "insight_en": "Excerpts from debates on the future of music publishing and the preservation of traditional A&R are driving strong engagement from the industry community."
     },
     {
       "id": "tr_5",
-      "title": "Graphic Novel Soundtracks",
-      "artist": "Zeina Abirached & Édouard Cour",
+      "title": "Piano Oriental",
+      "artist": "Zeina Abirached & Friends",
       "region": "FR",
-      "platform": "YT Shorts",
-      "hashtag": "#bdmusique",
+      "platform": "IG Reels",
+      "hashtag": "#BandeDessinee",
       "growth": "+95% / 24h",
-      "creations": "1,9K vidéos",
-      "creations_en": "1.9K videos",
+      "creations": "6,3K vidéos",
+      "creations_en": "6.3K videos",
       "indie": true,
-      "genre": "Spoken Word / Classical Crossover",
-      "insight": "Le pont culturel entre la bande dessinée et les univers sonores (piano, concert dessiné) trouve un écho qualitatif sur YouTube Shorts auprès des passionnés de contre-cultures.",
-      "insight_en": "The cultural crossover between graphic novels and sonic environments (piano, live drawing concerts) is finding niche appreciation on YouTube Shorts."
+      "genre": "World / Instrumental",
+      "insight": "Mise en avant des ambiances sonores acoustiques inspirées de la bande dessinée, ouvrant des opportunités de synchronisation pour des projets narratifs.",
+      "insight_en": "Highlighting acoustic soundscapes inspired by graphic novels, opening up sync opportunities for narrative-driven projects."
     },
     {
       "id": "tr_6",
-      "title": "Fraud & Royalty Protection",
-      "artist": "MIDiA / Trapital Analysis",
+      "title": "Sync Flow",
+      "artist": "Indie Composer",
       "region": "EU",
-      "platform": "Threads",
-      "hashtag": "#streamingfraud",
-      "growth": "+250% / 24h",
-      "creations": "5,0K posts",
-      "creations_en": "5.0K posts",
+      "platform": "TikTok",
+      "hashtag": "#MusicSupervision",
+      "growth": "+270% / 24h",
+      "creations": "15,8K vidéos",
+      "creations_en": "15.8K videos",
       "indie": true,
-      "genre": "Music Business",
-      "insight": "Les dé bats autour de la fraude au streaming et de l'impact des systèmes de détection sur les artistes indépendants mobilisent la communauté publishing et juridique.",
-      "insight_en": "Discussions surrounding streaming manipulation and the impact of detection crackdowns on independent artists are actively mobilizing the publishing and legal community."
+      "genre": "Cinematic",
+      "insight": "Tutoriels et conseils de superviseurs musicaux sur les méthodes de placement de chansons dans les séries et films, très prisés par les auteurs-compositeurs indépendants.",
+      "insight_en": "Tutorials and tips from music supervisors on placement methods in series and films, highly valued by independent songwriters."
+    },
+    {
+      "id": "tr_7",
+      "title": "Festive Melancholy",
+      "artist": "Winter Project",
+      "region": "FR",
+      "platform": "YT Shorts",
+      "hashtag": "#ChristmasCarols",
+      "growth": "+310% / 24h",
+      "creations": "22,6K vidéos",
+      "creations_en": "22.6K videos",
+      "indie": true,
+      "genre": "Indie Pop",
+      "insight": "Reprises minimalistes de classiques de fin d'année et de chants de Noël revisités par la scène indépendante française.",
+      "insight_en": "Minimalist covers of year-end classics and Christmas carols revisited by the French independent scene."
     }
   ]
 }
