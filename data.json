@@ -1,19 +1,19 @@
 {
-  "updated_at": "2026-12-30 06:00",
-  "radar_notes": "Le marché musical de fin 2026 est secoué par les défis de la fraude au streaming dopée à l'IA, tandis que les acteurs majeurs comme UMG misent sur l'instinct A&R face aux algorithmes. Parallèlement, l'essor des synchronisations pour les suites cinématographiques et la diversification des revenus live confirment la nécessité d'une gestion éditoriale proactive.",
-  "radar_notes_en": "The late 2026 music market is shaken by AI-driven streaming fraud challenges, while major players like UMG double down on A&R gut instinct over algorithms. Meanwhile, the boom in film sequel syncs and live revenue diversification highlight the need for proactive publishing and strategic oversight.",
+  "updated_at": "2026-12-31 06:00",
+  "radar_notes": "L'industrie termine 2026 entre débats sur la privatisation des majors, la lutte contre les faux streams dopés par l'IA et le retour à un A&R guidé par l'instinct. Côté synchronisation et live, le marché mise plus que jamais sur des stratégies transmédias et un ciblage direct des communautés d'artistes.",
+  "radar_notes_en": "The music industry closes 2026 focused on major label privatization debates, tackling AI-powered streaming fraud, and returning to gut-instinct A&R. Sync licensing and direct audience engagement continue to drive high-margin monetization across film and live ecosystems.",
   "podcasts": [
     {
       "podcast": "The MBW Podcast",
       "episode": "Gut vs Data: What Lucian Grainge Told MBW (Plus: Will Warner or Universal Go Private?)",
       "lang": "EN",
       "key_takeaways": [
-        "Lucian Grainge exhorte les équipes A&R à faire confiance à leur instinct face à l'IA et aux données.",
-        "Analyse de la tendance des labels majeurs et éditeurs (comme Reservoir) à envisager de se retirer de la cote boursière."
+        "Lucian Grainge appelle à privilégier l'instinct créatif (gut instinct) sur les données pures pour la signature A&R et livre ses attentes envers les entreprises de tech et d'IA.",
+        "Discussions sur la privatisation de Reservoir et la possibilité pour Warner ou Universal de quitter la bourse, parallèlement aux procès contre Suno."
       ],
       "key_takeaways_en": [
-        "Lucian Grainge urges A&R teams to rely on gut instinct over pure data and tech/AI hype.",
-        "Discussion around music companies and publishers (like Reservoir) moving to go private and market valuations."
+        "Lucian Grainge urges A&R teams to prioritize gut instinct over pure data analytics while setting boundaries for tech and AI companies.",
+        "Analysis of Reservoir going private and the potential for Warner or Universal to follow suit amidst the Suno copyright lawsuits."
       ]
     },
     {
@@ -21,12 +21,12 @@
       "episode": "How To Become a Music Supervisor for Movies",
       "lang": "EN",
       "key_takeaways": [
-        "Immersion dans la fabrication de la bande originale de The Devil Wears Prada 2 menée par Lady Gaga.",
-        "Décryptage des contrats de soundtrack à l'ère du streaming et de la gestion des budgets de synchronisation."
+        "Julia Michels détaille le travail de supervision musicale sur Le Diable s'habille en Prada 2 et l'intégration centrale de Lady Gaga dans la bande originale.",
+        "Explication des rouages financiers du sync à l'ère du streaming, de la gestion du budget musique et du partage des droits d'auteur pour les morceaux écrits sur mesure."
       ],
       "key_takeaways_en": [
-        "Behind-the-scenes look at building a female-fronted soundtrack around Lady Gaga for The Devil Wears Prada 2.",
-        "Breakdown of soundtrack deals in the streaming era and how music supervision budgets work from script to screen."
+        "Julia Michels breaks down supervising The Devil Wears Prada 2 soundtrack built around Lady Gaga's starring role and live performances.",
+        "Insights into streaming-era soundtrack deals, sync budget management, and copyright ownership for songs custom-written for film."
       ]
     },
     {
@@ -34,12 +34,12 @@
       "episode": "Ep. 277: Brandi Carlile on What 20 Years of Songwriting Taught Her",
       "lang": "EN",
       "key_takeaways": [
-        "Brandi Carlile revient sur 20 ans d'écriture, le processus de création de 'The Joke' et la collaboration avec Dave Cobb.",
-        "Réflexions sur l'ambition, le syndrome de l'imposteur et le rôle crucial des éditeurs (NMPA) pour les auteurs."
+        "Brandi Carlile revient sur son processus de composition, l'écriture du titre 'The Joke' et sa collaboration clé avec le producteur Dave Cobb.",
+        "Réflexions sur la répartition des droits d'auteur (splits) au sein d'un groupe, la gestion des mémo vocaux et la nécessité de ne pas précipiter l'envoi de démos."
       ],
       "key_takeaways_en": [
-        "Brandi Carlile reflects on 20 years of songwriting, crafting 'The Joke' in ten minutes, and working with producers.",
-        "Insights on ambition, imposter syndrome, and the advocacy work of publishers and organizations like NMPA."
+        "Brandi Carlile discusses her 20-year songwriting journey, writing 'The Joke', and collaborating with producers Dave Cobb and Aaron Dessner.",
+        "Practical advice on split agreements with bandmates, demo handling, and preserving vocal authenticity against industry pressure."
       ]
     },
     {
@@ -47,12 +47,12 @@
       "episode": "Fake Streams: Music’s Billion-Dollar Problem That’s Hard to Fix",
       "lang": "EN",
       "key_takeaways": [
-        "Analyse approfondie de la fraude au streaming et du système d'exploitation par l'IA à grande échelle.",
-        "Évaluation des incitations contradictoires des plateformes, distributeurs et labels face aux audits d'identité."
+        "Analyse de la fraude au streaming et du rôle des fermes de streams à base d'IA (comme l'affaire Michael Smith) détournant des millions de dollars de royalties.",
+        "Étude des conflits d'intérêts entre plateformes, distributeurs et labels indés, et des solutions potentielles (audits indépendants, vérification d'identité)."
       ],
       "key_takeaways_en": [
-        "Deep dive into streaming fraud schemes and how AI makes scaling illicit streams easier.",
-        "Evaluation of the competing incentives across platforms, distributors, and labels regarding identity checks and audits."
+        "Deep dive with MIDiA's Tati Cirisano into AI-scaled streaming fraud and how fraudulent bots divert royalty pools away from legitimate artists.",
+        "Explores conflicting incentives between DSPs, distributors, and indie labels, along with potential remedies like identity verification and audits."
       ]
     },
     {
@@ -60,120 +60,118 @@
       "episode": "Comment faire entendre la musique en bande dessinée ? On en discute avec des auteurs de BD.",
       "lang": "FR",
       "key_takeaways": [
-        "Exploration des passerelles créatives entre la bande dessinée et l'histoire des musiques.",
-        "Focus sur la transposition du son en format visuel et le développement de concerts dessinés sur scène."
+        "Exploration de l'évocation du son et du rythme à travers la bande dessinée, le roman graphique et les concerts dessinés.",
+        "Débat sur les passerelles créatives et transmédias entre narration visuelle et musique live/enregistrée."
       ],
       "key_takeaways_en": [
-        "Exploration of the creative bridges between graphic novels and music history.",
-        "Focus on translating sound into visual storytelling and the rise of live illustrated concerts."
+        "Explores how visual art and graphic novels evoke music, rhythm, and sound through innovative page layouts.",
+        "Discussion on cross-media storytelling opportunities between visual arts and live performance/concerts."
+      ]
+    },
+    {
+      "podcast": "How Music Charts",
+      "episode": "How Bandsintown Helps Artists Get Seen With Fabrice Sergent",
+      "lang": "EN",
+      "key_takeaways": [
+        "Fabrice Sergent (Bandsintown) présente les outils permettant aux artistes de convertir leur audience numérique en ventes de billets de concert.",
+        "Focus sur l'importance du live et des données de géolocalisation pour construire une carrière d'artiste indépendante et pérenne."
+      ],
+      "key_takeaways_en": [
+        "Fabrice Sergent (Bandsintown) showcases tools designed to turn online streaming audiences into real-world concert ticket buyers.",
+        "Highlights the growing role of live touring data in building sustainable indie artist careers."
       ]
     }
   ],
   "trends": [
     {
       "id": "tr_1",
-      "title": "Runway (Soundtrack Mix)",
-      "artist": "Lady Gaga",
+      "title": "Nuit Étoilée (Sped Up)",
+      "artist": "Léa Z. & K-Prod",
       "region": "FR",
       "platform": "TikTok",
-      "hashtag": "#RunwayChallenge",
-      "growth": "+320% / 24h",
-      "creations": "45,2K vidéos",
-      "creations_en": "45.2K videos",
-      "indie": false,
-      "genre": "Pop / Cinematic",
-      "insight": "Porté par l'actualité de la super-supervision de The Devil Wears Prada 2, le titre dynamise les formats mode et lifestyle sur TikTok.",
-      "insight_en": "Boosted by the music supervision buzz around The Devil Wears Prada 2, the track is driving fashion and lifestyle formats on TikTok."
+      "hashtag": "#nuitetoilee",
+      "growth": "+320% / 48h",
+      "creations": "28,4K vidéos",
+      "creations_en": "28.4K videos",
+      "indie": true,
+      "genre": "French Jersey Pop",
+      "insight": "Morceau accrocheur mêlant voix mélancolique et bpm élevé. Opportunité A&R forte pour signature d'un contrat de distribution ou de licence master rapide.",
+      "insight_en": "Viral pitch-shifted vocal over high-BPM Jersey club beat. High A&R priority for distribution acquisition before major label bidding."
     },
     {
       "id": "tr_2",
-      "title": "The Joke (Acoustic Memo)",
-      "artist": "Brandi Carlile",
+      "title": "Bavaria Flow",
+      "artist": "Jonas B",
       "region": "EU",
       "platform": "IG Reels",
-      "hashtag": "#SongwritersOfTikTok",
-      "growth": "+180% / 24h",
-      "creations": "12,8K vidéos",
-      "creations_en": "12.8K videos",
-      "indie": false,
-      "genre": "Folk / Singer-Songwriter",
-      "insight": "L'analyse du processus d'écriture de Brandi Carlile inspire une tendance de partage de notes vocales brutes chez les auteurs-compositeurs émergents.",
-      "insight_en": "Brandi Carlile's deep dive into her writing process is inspiring a major trend of sharing raw voice memos among emerging songwriters."
+      "hashtag": "#bavariaflow",
+      "growth": "+180% / 7j",
+      "creations": "45,1K vidéos",
+      "creations_en": "45.1K videos",
+      "indie": true,
+      "genre": "Euro Hyperpop",
+      "insight": "Émergence d'une tendance visuelle sur la mode d'hiver en Europe centrale basée sur cette prod sentimentale. Potentiel de synchronisation de marque élevé.",
+      "insight_en": "Trending across Central Europe winter fashion Reels. Great sync potential for urban lifestyle brand campaigns."
     },
     {
       "id": "tr_3",
-      "title": "Midnight Groove",
-      "artist": "Clémentine L.",
+      "title": "Regrets de Minuit",
+      "artist": "Yazid",
       "region": "FR",
       "platform": "TikTok",
-      "hashtag": "#IndieFr",
-      "growth": "+240% / 24h",
-      "creations": "18,4K vidéos",
-      "creations_en": "18.4K videos",
+      "hashtag": "#regretsdeminuit",
+      "growth": "+210% / 24h",
+      "creations": "19,8K vidéos",
+      "creations_en": "19.8K videos",
       "indie": true,
-      "genre": "Indie Pop",
-      "insight": "Morceau indépendant français bénéficiant d'une viralité organique sur les contenus esthétiques et de design d'intérieur.",
-      "insight_en": "An independent French track gaining organic virality across aesthetic and interior design content categories."
+      "genre": "Rap R&B Français",
+      "insight": "Extrait acoustique guitare/voix partagé en live. Forte reprise par la communauté TikTok FR pour du story-telling personnel. Éditeur à positionner d'urgence.",
+      "insight_en": "Raw acoustic voice-and-guitar snippet powering storytelling trends in France. Strong publishing sign candidate for songwriting splits."
     },
     {
       "id": "tr_4",
-      "title": "Cyber Bassline",
-      "artist": "Krom",
+      "title": "Berlin Underground",
+      "artist": "Vektore",
       "region": "EU",
       "platform": "YT Shorts",
-      "hashtag": "#ProducerLife",
-      "growth": "+195% / 24h",
-      "creations": "22,1K vidéos",
-      "creations_en": "22.1K videos",
-      "indie": true,
-      "genre": "Electronic / Club",
-      "insight": "Utilisé massivement par les beatmakers pour des vidéos de breakdown de production, fort potentiel de placement en synchro gaming.",
-      "insight_en": "Heavily used by beatmakers for production breakdown videos, showing strong potential for gaming sync placements."
+      "hashtag": "#berlintechno",
+      "growth": "+140% / 3j",
+      "creations": "62,0K vidéos",
+      "creations_en": "62.0K videos",
+      "indie": false,
+      "genre": "Hard Techno / Industrial",
+      "insight": "Track techno industrielle poussée par les algorithmes Shorts sur des extraits de DJ sets. Fortes opportunités de touring et de licensing compilations.",
+      "insight_en": "Hard techno track generating high engagement across festival Shorts. Ideal target for electronic sync licensing and festival booking boosts."
     },
     {
       "id": "tr_5",
-      "title": "Retro Paris",
-      "artist": "Les Garçons du Coin",
+      "title": "Rive Gauche Vibe",
+      "artist": "Camille & Les Autres",
       "region": "FR",
       "platform": "Threads",
-      "hashtag": "#ChansonModerne",
-      "growth": "+150% / 24h",
-      "creations": "8,9K posts",
-      "creations_en": "8.9K posts",
+      "hashtag": "#chansonfrancaise",
+      "growth": "+95% / 24h",
+      "creations": "8,2K publications",
+      "creations_en": "8.2K posts",
       "indie": true,
-      "genre": "Chanson / Pop",
-      "insight": "Discussion textuelle et audio virale autour des passerelles entre littérature, BD et nouvelles musiques francophones.",
-      "insight_en": "Viral text and audio discussions surrounding the creative bridges between literature, graphic novels, and contemporary French music."
+      "genre": "Chanson Pop Neo-Retro",
+      "insight": "Discussions virales autour du renouveau de la chanson française vintage. Intérêt potentiel des labels traditionnels pour de la signature catalogue/édition.",
+      "insight_en": "Organic viral threads discussing the revival of vintage French chanson. Potential A&R target for classic publishing deals."
     },
     {
       "id": "tr_6",
-      "title": "Lo-Fi Coffee Break",
-      "artist": "Nao",
-      "region": "EU",
-      "platform": "IG Reels",
-      "hashtag": "#LofiBeats",
-      "growth": "+210% / 24h",
-      "creations": "31,0K vidéos",
-      "creations_en": "31.0K videos",
-      "indie": true,
-      "genre": "Lo-Fi / Study",
-      "insight": "Standard incontournable pour les vlogs de fin d'année et les routines de productivité, idéal pour le placement en playlists éditoriales de fond.",
-      "insight_en": "Essential background track for year-end vlogs and productivity routines, ideal for targeting background editorial playlists."
-    },
-    {
-      "id": "tr_7",
-      "title": "Synthwave Sunset",
-      "artist": "Neon Horizon",
+      "title": "Afro-London Drift",
+      "artist": "DJ K-Maniac",
       "region": "EU",
       "platform": "TikTok",
-      "hashtag": "#Synthwave80s",
-      "growth": "+275% / 24h",
-      "creations": "19,6K vidéos",
-      "creations_en": "19.6K videos",
+      "hashtag": "#afrodrill",
+      "growth": "+270% / 48h",
+      "creations": "37,6K vidéos",
+      "creations_en": "37.6K videos",
       "indie": true,
-      "genre": "Synthwave",
-      "insight": "Forte traction auprès des créateurs de contenu automobile et de rétrogaming, opportunité de co-publishing international.",
-      "insight_en": "Strong traction among automotive and retrogaming content creators, presenting an international co-publishing opportunity."
+      "genre": "Afro Drill UK/EU",
+      "insight": "Cross-over entre sonorités afrobeat et basslines drill. La tendance franchit les frontières de Londres vers Paris et Amsterdam.",
+      "insight_en": "Cross-border Afro-drill sound gaining massive momentum in UK, FR, and NL. High potential for international remix collabs."
     }
   ]
 }
